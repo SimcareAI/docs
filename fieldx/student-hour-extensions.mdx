@@ -1,0 +1,81 @@
+---
+title: "Extending a Student's Hours"
+description: "Let one student keep logging hours after their cohort's term ends, with hour reports for the extra dates added automatically."
+---
+
+Use an hour extension when one student needs more time to finish their hours, for example an incomplete grade or a placement that runs into the next month. The extension only affects that student. The term, the cohort, and every other student stay as they are.
+
+An extension does three things for the student:
+
+- Lets them log hours in the cohort on the extended dates.
+- Adds hour reports for those dates, following the cohort's report schedule.
+- Optionally stretches their summary log so it covers the extra dates.
+
+Program Admins and faculty (teachers) in the program can grant and revoke extensions.
+
+<Note>
+  This is different from a [term application extension](/fieldx/step-3-1-approving-students#granting-a-term-extension), which lets a student apply for a term after its application window has closed.
+</Note>
+
+## Grant an extension
+
+<Steps>
+  <Step title="Open the student in the cohort">
+    Open **Cohorts**, select the cohort, and go to the **Members** tab. On the **Students** segment, find the student's row.
+  </Step>
+  <Step title="Click Extend Hours">
+    Choose a **From** date and a **Through** date. An extension can cover at most 180 days.
+  </Step>
+  <Step title="Review the hour reports to add">
+    Once both dates are set, the dialog lists the hour reports it will add under **Hour reports to add**. Every report is ticked. Untick any you don't want.
+  </Step>
+  <Step title="Choose whether to stretch a summary log">
+    If the student has an unsigned summary log that ends before the extension does, it appears under **Stretch summary logs**. Tick it to move its end date to the extension's **Through** date. It starts unticked.
+  </Step>
+  <Step title="Add a reason and save">
+    Optionally add a **Reason**, then click **Save extension**. The confirmation tells you how many reports were added and stretched.
+  </Step>
+</Steps>
+
+The button on the student's row reads **Hours Extended** while the student has an active extension.
+
+## How the hour reports are chosen
+
+FieldX continues the cohort's own repeating hour report, using the same report, cadence, and signers.
+
+- **Same periods as the cohort.** A weekly report adds one report per week, and a biweekly report adds one every two weeks. The first and last periods are cut to the extension's dates. For example, a biweekly report with an extension from Jan 1 to Jan 15 adds Jan 1–11 and Jan 12–15.
+- **Stopped or ended schedules still count.** If the cohort's schedule has ended or was stopped, the extension still uses its report and cadence.
+- **No duplicates.** If the student already has an hour report for some of the dates, for example ones you assigned by hand, those dates are skipped. If they already have reports for all the dates, no reports are added.
+- **Active schedules aren't doubled.** If the cohort's schedule is still running, it keeps issuing the student's reports up to its **Repeat Until** date. The extension only adds reports after that date.
+- **Due dates.** Each report is due the same number of days after its period ends as the cohort's reports. If the schedule has due dates turned off, so do these reports.
+
+All the reports are created when you save. Each one appears on the student's list shortly before it's due, and the student can sign it once its period ends, like any other hour report.
+
+If the cohort has no repeating hour report, the dialog says so and no reports are added. You can still assign reports to the student yourself from **Assignments**. See [Assigning a form or report](/fieldx/step-4-create-assign-tasks#assigning-a-form-or-report).
+
+## Stretch a summary log
+
+A summary log is a report that covers the whole term, such as a **Summary Log** from the first day of the term to the last. Stretching moves its end date for this one student. Classmates keep their original dates.
+
+- **When you grant:** tick the log under **Stretch summary logs**.
+- **For an extension you already granted:** open **Hours Extended**. Under the extension in **Active extensions**, click **Stretch to** next to the log.
+
+FieldX only offers reports that span more than a month, end before the extension does, and haven't been started yet. Once anyone signs or submits the report, it can't be stretched. To change a report someone has already signed, reset it or assign a new one.
+
+## Revoke an extension
+
+Open **Hours Extended** on the student's row and click **Revoke** next to the extension. Revoking:
+
+- Stops the student logging hours on the extended dates.
+- Removes the reports the extension added that nobody has started.
+- Moves any stretched summary log back to its original end date, if it's still unsigned.
+
+Reports someone has already signed or submitted are kept. The confirmation tells you what was removed, moved back, and kept.
+
+## Troubleshooting
+
+**No reports were added.** Either the cohort has no repeating hour report, or the student already has reports for every extended date. Check the student's reports in the cohort. If any are missing, assign them from **Assignments**.
+
+**The student can't log hours on a date.** Check that the date falls between the extension's **From** and **Through** dates, and that the extension hasn't been revoked.
+
+**The summary log isn't offered for stretching.** Either it has been signed or submitted, it already ends on or after the extension's end, or it covers a month or less.
