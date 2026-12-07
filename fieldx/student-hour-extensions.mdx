@@ -24,7 +24,7 @@ Program Admins and faculty (teachers) in the program can grant and revoke extens
     Open **Cohorts**, select the cohort, and go to the **Members** tab. On the **Students** segment, find the student's row.
   </Step>
   <Step title="Click Extend Hours">
-    **From** starts as the day after the cohort's term ends (or after the student's latest extension ends), and **Through** starts four weeks later. Change either date as needed. An extension can cover at most 180 days. If the student already has an extension, the dialog shows **Currently extended through** with the date.
+    **From** starts as the day after the cohort's term ends (or after the student's latest extension ends), and **Through** starts four weeks later. Change either date as needed. **From** can't be earlier than the day after the term ends, and an extension can cover at most 180 days. If the student already has an extension, the dialog shows **Currently extended through** with the date.
   </Step>
   <Step title="Review the hour reports to add">
     Once both dates are set, the dialog lists the hour reports it will add under **Hour reports to add**. Every report is ticked. Untick any you don't want.
@@ -49,6 +49,8 @@ FieldX continues the cohort's own repeating hour report, using the same report, 
 - **Active schedules aren't doubled.** If the cohort's schedule is still running, it keeps issuing the student's reports up to its **Repeat Until** date. The extension only adds reports after that date.
 - **Due dates.** Each report is due the same number of days after its period ends as the cohort's reports. If the schedule has due dates turned off, so do these reports.
 
+Each added report's name starts with **(Extension)**, for example **(Extension) Weekly Hours Log**, so you and the student can tell them apart from the term's reports.
+
 All the reports are created when you save. Each one appears on the student's list shortly before it's due, and the student can sign it once its period ends, like any other hour report.
 
 If the cohort has no repeating hour report, the dialog says so and no reports are added. You can still assign reports to the student yourself from **Assignments**. See [Assigning a form or report](/fieldx/step-4-create-assign-tasks#assigning-a-form-or-report).
@@ -67,10 +69,10 @@ FieldX only offers reports that span more than a month, end before the extension
 Open **Hours Extended** on the student's row and click **Revoke** next to the extension. Revoking:
 
 - Stops the student logging hours on the extended dates.
-- Removes the reports the extension added that nobody has started.
-- Moves any stretched summary log back to its original end date, if it's still unsigned.
+- Removes the reports the extension added that nobody has started and that have no hours linked.
+- Moves any stretched summary log back, if it's still unsigned. If the student has another active extension, the log moves back to that extension's end date; otherwise it returns to its original end date.
 
-Reports someone has already signed or submitted are kept. The confirmation tells you what was removed, moved back, and kept.
+Reports someone has already signed or submitted, or that already have hours linked, are kept. The confirmation tells you what was removed, moved back, and kept.
 
 ## Troubleshooting
 
