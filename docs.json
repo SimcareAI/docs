@@ -2,6 +2,23 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "SimCare",
+  "description": "Help guides for SimCare Simulations, FieldX, and Meet: practice counseling with AI clients, manage field placements and hours, and record supervision sessions.",
+  "seo": {
+    "indexing": "navigable",
+    "metatags": {
+      "og:site_name": "SimCare"
+    },
+    "organization": {
+      "id": "https://simcare.ai/#organization",
+      "name": "SimCare",
+      "legalName": "SimCare AI",
+      "url": "https://simcare.ai",
+      "logo": "https://simcare.ai/assets/logo.png",
+      "sameAs": [
+        "https://linkedin.com/company/simcare"
+      ]
+    }
+  },
   "colors": {
     "primary": "#4318FF",
     "light": "#7551FF",
@@ -189,7 +206,7 @@
   "logo": {
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg",
-    "href": "https://app.simcare.ai/"
+    "href": "https://simcare.ai"
   },
   "navbar": {
     "links": [],
@@ -208,6 +225,81 @@
     {
       "source": "/fieldx/students/multi-person-forms",
       "destination": "/fieldx/students/step-1-getting-started-and-clearance-tasks#multi-person-forms-signers",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/live-session-recordings",
+      "destination": "/meet/what-is-meet",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-1-getting-started",
+      "destination": "/fieldx/site/step-1-getting-started",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-1-getting-started-and-clearance-tasks",
+      "destination": "/fieldx/students/step-1-getting-started-and-clearance-tasks",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-1-joining-cohorts",
+      "destination": "/fieldx/faculty/step-1-joining-cohorts",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-2-the-field-experience-dashboard",
+      "destination": "/fieldx/students/step-2-the-field-experience-dashboard",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-2-viewing-student-progress",
+      "destination": "/fieldx/faculty/step-2-viewing-student-progress",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-3-signing-off-on-hours",
+      "destination": "/fieldx/faculty/step-3-signing-off-on-hours",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-3-the-timesheet-tab-logging-hours",
+      "destination": "/fieldx/students/step-3-the-timesheet-tab-logging-hours",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-4-completing-evaluations",
+      "destination": "/fieldx/faculty/step-3-signing-off-on-hours",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-4-filling-out-evaluations",
+      "destination": "/fieldx/site/step-3-signing-off-on-hours",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-4-the-cohorts-tab",
+      "destination": "/fieldx/students/step-4-the-cohorts-tab",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-5-emailing-site-supervisors",
+      "destination": "/fieldx/step-1-adding-managing-faculty-students",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-5-my-sites",
+      "destination": "/fieldx/students/step-5-my-sites",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-6-helpful-tools-notes-to-dos",
+      "destination": "/fieldx/students/step-6-helpful-tools-notes-to-dos",
+      "permanent": true
+    },
+    {
+      "source": "/fieldx/step-6-running-reports",
+      "destination": "/fieldx/step-6-evaluations-reports-information",
       "permanent": true
     }
   ],
