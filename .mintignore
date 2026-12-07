@@ -2,6 +2,11 @@
 # .git, .github, .claude, .agents, .idea, node_modules,
 # README.md, LICENSE.md, CHANGELOG.md, CONTRIBUTING.md
 
+# Internal notes kept in the repo but not published as docs pages
+AGENTS.md
+audit/
+pg_stat_statements_snapshot_*.md
+
 # Draft content
 drafts/
 *.draft.mdx
