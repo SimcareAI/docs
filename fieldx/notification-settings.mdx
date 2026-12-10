@@ -1,11 +1,11 @@
 ---
 title: "Notification Settings"
-description: "Configure faculty digests, insurance alerts, due-date reminders, student site-change alerts, faculty email copies, and admin recipients."
+description: "Configure faculty digests, insurance and agreement alerts, due-date reminders, student site-change alerts, faculty email copies, and admin recipients."
 ---
 
 Open **Program Settings → Notifications** (`/program#notifications`) to configure program email automation. Choose your settings, then select **Save Settings** and wait for **Settings saved.** Changes are not saved merely by toggling a switch.
 
-The six automation switches are off by default. Each has its own recipients and purpose; **Notification Recipients** is not a master mailing list for every email.
+The automation switches are off by default. Each has its own recipients and purpose; **Notification Recipients** is not a master mailing list for every email.
 
 ## Daily Assignment Digest
 
@@ -32,6 +32,22 @@ Turn on **Insurance Expiration Alerts** for student insurance documents approach
 The setting describes alerts to students and program admins. It does not offer custom intervals or an editor for the insurance expiration date. Check the student's insurance record if the date is missing or incorrect.
 
 This setting concerns student insurance, not the expiration badges on uploaded site agreements.
+
+Alerts go only to current students: active members of the program who are not alumni, including students still waiting for their first placement. Students whose placement terms have all ended are not emailed. A program admin gets one summary email per day listing every student whose insurance reached a milestone or expired, instead of one email per student.
+
+## Agreement & MOU Expiration Alerts
+
+Turn on **Agreement & MOU Expiration Alerts** to email students and program admins when a student's MOU, per-student agreement, or other dated document on their **Documents** tab is approaching its expiration date. Alerts go out:
+
+- 30, 14, 7, and 1 day before expiration.
+- On the expiration date.
+- Once after the document has expired.
+
+Each document is tracked on its own, so a student with an MOU and a separate agreement gets alerts for each. The student gets their own email per document, and a program admin gets one summary email listing every document that reached a milestone or expired. Graduates are not emailed.
+
+When you upload an agreement on a student's **Documents** tab, choose its type (**Per Student**, **MOU**, or **Other**) and enter the expiration date. If you leave the date empty, FieldX tries to read it from the document. You can edit a document's type and expiration date later. Changing the date restarts the alerts for the new date.
+
+This setting concerns documents on a student's record, not agreements uploaded on a site's **Documents** tab.
 
 ## Form Due-Date Reminders
 
@@ -123,3 +139,4 @@ See [Site Details & Documents](/fieldx/site-details-and-documents) for site foll
 | A faculty member received no copy | Check their assignment, the email category, exclusions, and whether the message concerns one identifiable student. |
 | Admins still receive notifications after the list was cleared | Empty means all active admins. Select a specific subset or disable the relevant automation. |
 | A site agreement is expiring but no insurance alert arrived | Insurance Expiration Alerts concerns student insurance. Site-document expiration badges are a different feature. |
+| A student's MOU is expiring but no alert arrived | Confirm **Agreement & MOU Expiration Alerts** is on and saved, the document is on the student's **Documents** tab, and it has an expiration date. |
