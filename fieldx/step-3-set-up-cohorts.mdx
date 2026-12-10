@@ -14,7 +14,7 @@ Cohorts are the primary way to organize students into groups — class sections,
 
 Open the **Cohorts** tab and click **Create Cohort**.
 
-<Frame caption="Use Copy from existing cohort to reuse assignments and schedules, then select Academic Terms.">
+<Frame caption="Use Start from an existing cohort or template to reuse assignments and schedules, then select the academic term.">
   ![Create New Cohort form with red arrows marking the source cohort and academic terms](/images/fieldx/audit/admin-create-cohort.png)
 </Frame>
 
@@ -22,15 +22,22 @@ The create modal asks for:
 
 | Field | Notes |
 | --- | --- |
+| **Start from an existing cohort or template** | Optional. Copies settings, one-time assignments, and recurring schedules from another cohort. Template cohorts are listed under their own heading. Leave it empty to start from scratch. |
+| **First assignment date** _(when copying)_ | Shifts all source assignment dates by the same offset. Empty means today. |
 | **Cohort Code** _(required)_ | Short identifier, e.g. `COU-501-A` |
 | **Cohort Name** _(required)_ | Descriptive name |
 | **Description** | Optional context |
-| **This is a template cohort** | Marks the cohort as a term-less template used as a copy source for each real intake — see [Template cohorts](#template-cohorts) |
-| **Copy from existing cohort** | Clone one-time assignments, recurring schedules, and settings from another cohort |
-| **First assignment date** _(when copying)_ | Shifts all source assignment dates by the same offset |
-| **Academic Terms** | Multi-select — student placements are auto-created using this term |
-| **Default Signing Faculty** | Default faculty signer used for report signatures |
-| **Hours Report Template** | Pre-selected with your program's newest template. Choose **Default — standard report** only if your program does not use custom hour categories (e.g. direct, indirect, supervision). |
+| **Academic term** | Multi-select — student placements are auto-created using this term |
+| **Copy members from a cohort** | Optional. Enrolls the active students of any cohort in your program, which can differ from the cohort you copied settings from. Turn on **Include teachers and admins** to copy them too. |
+| **More settings** | Collapsed by default. Holds **Signing faculty**, **Hours report template**, **Learning Contract variant**, and **This is a template cohort**. |
+
+Under **More settings**:
+
+- **Signing faculty** is the default faculty signer for reports. Leave it empty to sign as faculty yourself.
+- **Hours report template** is pre-selected with your program's newest template. Choose **Default (standard report)** only if your program does not use custom hour categories (e.g. direct, indirect, supervision).
+- **This is a template cohort** marks the cohort as a term-less template used as a copy source for each real intake — see [Template cohorts](#template-cohorts).
+
+Copied students get the new cohort's assignments. If copying members fails, the cohort is still created and the message after saving tells you.
 
 <Warning>
   **Need to change the hours template?** You can change it yourself from the cohort's **Settings → Hours Report Template** until students start logging hours — see [Changing the hours report template](#changing-the-hours-report-template). Once any hours are logged or reports are generated, the template is locked.
@@ -39,12 +46,12 @@ The create modal asks for:
 Click **Create Cohort** to save.
 
 <Tip>
-  The **Copy from existing cohort** \+ **First assignment date** combo is the fastest way to spin up a new semester — see [Next Semester Setup](/fieldx/step-5-next-semester-setup).
+  The **Start from an existing cohort or template** \+ **First assignment date** combo is the fastest way to spin up a new semester — see [Next Semester Setup](/fieldx/step-5-next-semester-setup).
 </Tip>
 
 ## Template cohorts
 
-Toggle **This is a template cohort** in the create or edit modal to mark a cohort as a template. A template is a term-less cohort you build once and copy from for each real intake — assign your standard forms, recurring schedules, and report templates to it, then use **Copy from existing cohort** each term to stamp out the real cohort.
+Toggle **This is a template cohort** in the create or edit modal to mark a cohort as a template. A template is a term-less cohort you build once and copy from for each real intake — assign your standard forms, recurring schedules, and report templates to it, then use **Start from an existing cohort or template** each term to stamp out the real cohort.
 
 Template cohorts follow a few rules:
 
