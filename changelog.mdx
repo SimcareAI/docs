@@ -3,6 +3,47 @@ title: "Changelog"
 description: "New features, updates, and fixes shipped to SimCare."
 ---
 
+<Update label="December 15, 2026">
+
+## New features
+
+- **Archive courses from Program Courses.** Program admins can choose **Archive course** or **Unarchive course** from a course's action menu, and switch between **Active** and **Archived** lists. Archived courses no longer appear in the LMS assignment picker, but links you already made keep working. See [Program Courses](/simulations/program-courses#archiving-a-course).
+- **Change one step of a submitted application.** With **Students Can Change One Step of a Submitted Application** turned on, a student who clicks **Edit** picks the step to change, saves it, and the change goes to the program without resubmitting. A separate setting can require a new application to change the site. See [Customization settings](/fieldx/step-0-2-customization-settings#settings).
+- **Application version history.** SimCare keeps every saved version of a clearance application, and the application review shows a **Version history** with what changed in each step. See [Version history](/fieldx/step-0-2-customization-settings#version-history).
+- **Date limits on date questions.** Form date questions can be limited to **Today or earlier** or **Today or later**, or filled in automatically with the date the form is completed. Clearance text steps can also ask for a date. See [Building forms](/fieldx/building-forms#date-questions).
+- **Notice on clearance pages.** Programs can show a plain-text notice, such as a deadline reminder, at the bottom of every clearance page, optionally only for certain levels. See [Customization settings](/fieldx/step-0-2-customization-settings#settings).
+- **Custom propose-site form.** A program can ask students on chosen tracks for a site type from its own list, whether the site is **Remote**, **In Person**, or **Hybrid**, and an optional application materials link when they propose a new site. Admins see the answers in the pending list and **Site Details**. See [Approving new site requests](/fieldx/step-2-managing-established-sites#approving-new-site-requests).
+- **Choose who gets supervisor document alerts.** When **Supervisor Document Alerts** is on, pick the admins who receive it under **Send this alert to**, or leave it empty to use your notification recipients. See [Notification settings](/fieldx/notification-settings#supervisor-document-alerts).
+- **Quick reactions on transcript notes.** Instructors can react to a note on a transcript with a quick emoji, such as a thumbs up or **Good insight**. Each person has one reaction per note, and picking another one swaps it.
+
+## Updates
+
+- **Embedded LMS launches open in a new tab.** When SimCare launches inside an LMS frame, you now see one **Open in a new tab** link that signs you in and opens the right page. Supported Canvas SpeedGrader reviews stay inline. Existing links work without relinking. See [Canvas LTI integration](/simulations/canvas-lti-integration#opening-simcare-from-inside-canvas).
+- **Overview remembers your term.** The **Term** selector on the FieldX Overview remembers your choice, counts pending tasks for students in other terms, and offers **Show all terms**. See [Getting started](/fieldx/step-0-getting-started#the-overview-tab).
+- **Skip Clearance closes unfinished clearance work.** Skipping clearance now archives the student's draft application and cancels unfinished clearance forms, so signers can't open them. Undoing the skip restores them. See [Adding & managing faculty & students](/fieldx/step-1-adding-managing-faculty-students).
+- **Program-assigned clearance signers are fixed.** On clearance form steps, students can't add reviewer sets or change signers the program assigned. They can still correct a signer they entered. See [Clearance tasks](/fieldx/students/step-1-getting-started-and-clearance-tasks#common-signer-issues).
+- **Checkpoint in the clearance step editor.** For two-part clearance, the step editor lists part 1, a locked **Checkpoint** row, then part 2, numbered as students see them. See [Customization settings](/fieldx/step-0-2-customization-settings#customizing-the-process).
+- **Clearance page polish.** The **Get Started** page shows the program logo larger, a single step no longer shows a lone "Step 1" label, and the review page hides the **Certifications** card when your program has no certificates. Form steps in clearance also save your last changes when you leave the step or the tab.
+- **Fewer interruptions in voice simulations.** The virtual patient now waits when you pause mid-sentence, such as after "Um,", instead of answering half a sentence.
+
+## Bug fixes
+
+- **Unsigned clearance forms.** A clearance form step with a required signature can no longer be submitted without signing.
+- **PowerPoint uploads.** File questions that allow PowerPoint now accept `.ppt` and `.pptx` files.
+- **Hours logged after a report is signed.** An entry logged into a completed report's dates now reopens that report so the entry can be approved. Signed documents and approved entries are kept.
+- **Report signer list.** The report summary now lists signers whose page is waiting on the student's signature.
+- **Changing a report signer.** Moving a report to a supervisor who already has a slot at the same site no longer drops timesheet entries from the document.
+- **Rejected site requests.** A program admin can now approve a site request that was previously rejected.
+- **Withdraw part 1.** **Withdraw part 1 to make changes** now appears only when it can succeed.
+- **Resume position after an edit.** Saving a step on a submitted application no longer moves your resume point back to that step.
+- **Assignments without AI feedback.** Reviews of these assignments now show the SOAP note, written answers and skills table, and their status no longer reads "AI feedback only". Previews use the assignment's session type, transcript clicks play the visible recording, and silence is measured from when you stop speaking.
+- **Client matching and instructor chat.** Client matching, assessment feedback and instructor chat work again after an AI model they used was retired.
+- **Practice session grading.** Practice sessions started without an assignment are no longer graded on intake and assessment skills unless they are intake sessions.
+- **Teachers with student accounts.** Accounts that teach a class can open **Classes**, and **My Learning** links to **Go to classes you teach**.
+- **Locked microphone at the start of a mini case.** If the opening greeting takes longer than 15 seconds, SimCare now falls back to a backup voice so your microphone unlocks.
+
+</Update>
+
 <Update label="December 14, 2026">
 
 ## New features

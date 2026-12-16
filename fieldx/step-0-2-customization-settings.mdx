@@ -107,6 +107,10 @@ The clearance process determines what students must complete before they can log
 
 Click **Configure Application Process** to add, remove, or reorder steps. Available step types include `Track Selection`, `Agreement`, `Site Selection`, `Supervisor Contact`, `Liability Upload`, **`Custom Question`**, and embedded forms or quizzes.
 
+A text step can ask for **A date** instead of free text. Students pick the date from a calendar, and you can limit it to today or earlier, or today or later.
+
+If your process has two-part clearance, the editor lists the part 1 steps, then a locked **Checkpoint** row, then the part 2 steps, numbered the way students see them.
+
 #### How changes affect existing applications
 
 Each time you save the application process, FieldX snapshots it as a new version. Every student application is pinned to the version that was current when the student created it, so:
@@ -123,6 +127,10 @@ Each time you save the application process, FieldX snapshots it as a new version
 Click **Configure Agreement Requirements** to manage the agreements students sign — set which agreements apply to which tracks, mark them required or optional, and connect them to DocuSeal templates.
 
 ![Clearance Configuration View](/images/customization-4.png)
+
+### Version history
+
+SimCare keeps every saved version of a student's application. When an application has more than one version, the application review shows a **Version history** section listing each version and what changed in each step, before and after.
 
 ### Student progress
 
@@ -148,6 +156,9 @@ Program-wide behavior toggles:
 - **Clear students once** — when on, a student with an approved clearance can't pick or submit a different term or track. Updates to the same term and track, and adding sites or supervisors, still work. Off by default.
 
 - **Hide pace status (On Track / Off Pace)** (under **Hours & Reports**) — when on, the **Overview** no longer shows whether students are on track or off pace. The **Status** column shows only application status, and the **Students Off Pace** card and **Pace** filter are hidden. Use it when your placements don't follow SimCare's term-based pacing. Off by default.
+- **Students Can Change One Step of a Submitted Application** (under **Student Applications**) — when on, a student who clicks **Edit** on a submitted application picks the one step they want to change, such as sites, supervisors, documents, or a text, upload or form step, and sees only that step. Saving sends the change to your program without submitting again, unless something else needs their attention first. Students can still choose to edit the whole application. Off by default.
+- **Changing Sites After Submitting Requires a New Application** (under **Student Applications**) — when on, a student can't change the site on an application they've already submitted. To change it, they start a new application, and the submitted one stays as it is. A student who submitted without a site can still add their first one. Off by default.
+- **Notice at the bottom of clearance pages** (under **Clearance & Re-Clearance**) — optional plain text shown in a box at the bottom of every clearance page a student sees, such as a deadline reminder. Use **Show the clearance notice only for these levels** to limit it to certain levels. Leave the text blank to show no box.
 - **Start button text** (under **Applications**) — renames the **Start New Application** button students use to begin their next clearance, and the heading of the dialog it opens. Leave it blank to keep **Start New Application**.
 - **School counseling supervisor details** (under **Sites**) — when on, a school counseling student who invites a new supervisor during clearance also provides the supervisor's phone number, degree, degree discipline, and whether they work at the school. The experience question asks for a minimum of 2 years of pertinent professional experience as a School Counselor.
 
