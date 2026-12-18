@@ -1,6 +1,6 @@
 ---
 title: "Getting Started as a Program Admin"
-description: "A first look at the FieldX Program Admin dashboard — the tab bar, KPI cards, and what each area is for."
+description: "A first look at the FieldX Program Admin dashboard — the tab bar, the Overview, and what each area is for."
 sidebarTitle: "1. Getting Started"
 ---
 
@@ -16,7 +16,7 @@ Your main tab bar has six destinations:
 
 | Tab | What's here |
 | --- | --- |
-| **Overview** | KPI cards, the term selector, the program-wide student table, and hours graphs |
+| **Overview** | A **Students \| Tasks** switch, the filter bar and term selector, the program-wide student table, and hours graphs |
 | **Cohorts** | Create and manage cohorts (your class sections) — open one to see its members, assignments, and settings |
 | **Sites** | The student sites, established program sites, and pending site requests waiting on your approval |
 | **Assignments** | The forms and report templates library — build forms, group them, and assign to cohorts |
@@ -31,21 +31,14 @@ Your main tab bar has six destinations:
 
 Here's what the Overview tab looks like once you have students:
 
-At the top you'll see three **KPI cards**:
+At the top, a **Students | Tasks** switch chooses what the Overview shows. **Students** shows the student table, and **Tasks** shows all of your tasks in one list: pending first, then in progress, rejected, and completed. The **Tasks** option shows how many tasks are pending. A student's **Tasks** button in the student table switches to that student's tasks on the same page.
 
-- **Students Off Pace** — students whose hours progress is behind schedule. Click the help icon beside an off-pace student in the table to open a **Why is X off pace?** modal listing every timesheet report needing attention, who it's waiting on, how many days overdue it is, and a **Remind** button that emails the pending signer directly. Pace is based on reports, not hours. Only reports on cohorts the student is currently in count.
-
-  If your program turns on **Hide pace status** in [Customization settings](/fieldx/step-0-2-customization-settings#settings), the Off Pace card, pace chips, and **Pace** filter don't appear.
-- **Average Completion** — average percentage of hours completed across your students
-- **Pending Tasks** — number of action items waiting on you
-
-Just below the KPIs is a **filter bar** with a search field, active filter chips, a **term selector** so you can scope all KPIs and graphs to a specific academic term, and a **More filters** button.
+On the same row is a **filter bar** with a search field, a **Term** selector that scopes the page to one academic term, a **Sub-program** selector if your program has sub-programs, a **Cohort** selector, and a **More filters** button.
 
 The **Term** selector remembers the term you pick, per program and browser, so the Overview opens on that term next time. Choosing the default term goes back to following the current term. When a term is selected, the selector shows how many pending tasks belong to students in other terms, and a **Show all terms** link appears under the toolbar.
 
-Clicking **More filters** opens a modal where you can narrow the table by:
+Clicking **More filters** opens a modal where you can narrow the table further, for example by:
 
-- **Cohort** — filter by a class section your students belong to
 - **Placement Status** — On Track, Off Pace, Completed, or Not in Term
 - **Application Status** — App: Approved, App: Pending Approval, App: Started, App: Not Started, or App: Rejected
 - **Hours** — bucketed by 0–20, 20–40, 40–60, 60–80, or 80\+ hours logged
@@ -53,11 +46,11 @@ Clicking **More filters** opens a modal where you can narrow the table by:
 
 Each active filter shows as a removable chip in the filter bar. Students whose application isn't approved yet display an **App:** chip in the student table so you can spot them at a glance; approved students show their pace status instead.
 
+Pace is based on reports, not hours, and only reports on cohorts the student is currently in count. Click the help icon beside an off-pace student in the table to open a **Why is X off pace?** modal listing every timesheet report needing attention, who it's waiting on, how many days overdue it is, and a **Remind** button that emails the pending signer directly. If your program turns on **Hide pace status** in [Customization settings](/fieldx/step-0-2-customization-settings#settings), pace chips and the **Pace** filter don't appear.
+
 <Tip>
   If your program has students enrolled in multiple programs at once, a small **N tasks from other programs** chip appears here listing forms those students owe to other programs.
 </Tip>
-
-If you're a program admin, a toolbar toggle swaps the student table for a **Placements** view: a spreadsheet-style table with each student's level, status, site, supervisor, address, phone, and website. You can search it, filter by status, and export it to Excel.
 
 Below the filter bar is a **student table** showing every active student in your program. Click any student row to open their full detail view (Overview, Insights, Sites, Timesheet, Learning Contract, Journal, Documents).
 

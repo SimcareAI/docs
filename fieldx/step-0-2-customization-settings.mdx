@@ -45,6 +45,10 @@ If your program has **Restrict Applications by Submission Window** turned on und
 
 A closed term is still visible to students during clearance, but they cannot select it for a new application — you'll see an **Applications Closed** chip next to the term status in the table. The submission window is independent of the term's own start and end dates and never affects students already placed in a term.
 
+To make one term the term students apply for, choose **Open for applications** on that term. A confirmation shows the dates the term's window will use. Other terms stay open unless you tick **Also close applications for the other terms today**; closed terms stop taking new applications after 11:59 PM Eastern that day, and students with an extension can still apply.
+
+If a student's draft application is on a term whose window has closed while another term is open for their level, the review step names the closed term, lists the open terms, and links back to the term step so the student can switch.
+
 To adjust several terms' open and close dates at once, open **Program Settings → Clearance Tasks** (the **Clearance & Placement** page) and click **Manage Submission Windows** in the header.
 
 ### Student tracks
@@ -118,7 +122,7 @@ Each time you save the application process, FieldX snapshots it as a new version
 - **New applications** use your latest configuration.
 - **In-progress and submitted applications** keep the requirements the student started with. Your edit never retroactively changes an application mid-flight.
 - Students with an in-progress or submitted application can pull in your changes themselves via **Update to latest requirements** in the Clearance Tasks menu. Their saved answers are kept, new steps are added as required, and steps you removed stay visible to them marked "No longer required."
-- **Approved students** pick up the latest requirements automatically if they later use **Update Application**.
+- **Approved students** who use **Update Application** for the same term stay on the requirements their application was filled in on, so forms they already signed stay visible. They can still choose **Update to latest requirements**. A new application cycle or a re-clearance starts on your latest configuration.
 
 <Tip>
   If you add a required step mid-term, tell affected students to run **Update to latest requirements** so the new step appears in their application.
@@ -160,6 +164,7 @@ Program-wide behavior toggles:
 - **Changing Sites After Submitting Requires a New Application** (under **Student Applications**) — when on, a student can't change the site on an application they've already submitted. To change it, they start a new application, and the submitted one stays as it is. A student who submitted without a site can still add their first one. Off by default.
 - **Notice at the bottom of clearance pages** (under **Clearance & Re-Clearance**) — optional plain text shown in a box at the bottom of every clearance page a student sees, such as a deadline reminder. Use **Show the clearance notice only for these levels** to limit it to certain levels. Leave the text blank to show no box.
 - **Start button text** (under **Applications**) — renames the **Start New Application** button students use to begin their next clearance, and the heading of the dialog it opens. Leave it blank to keep **Start New Application**.
+- **Student document folders** (under **Document Center**) — add named folders to every current and future student profile, such as one for site supervisor correspondence. Folders appear on the student's **Documents** tab for program staff only, and files stay with the student across all terms. Each file can be up to 4 MB. You can add folders, but you can't rename or remove one after saving.
 - **School counseling supervisor details** (under **Sites**) — when on, a school counseling student who invites a new supervisor during clearance also provides the supervisor's phone number, degree, degree discipline, and whether they work at the school. The experience question asks for a minimum of 2 years of pertinent professional experience as a School Counselor.
 
 ### Ask AI for settings
