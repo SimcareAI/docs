@@ -29,10 +29,11 @@ When a program restricts visibility, hidden clients disappear everywhere student
 - The **Presenting Issues** browse page
 - The client picker when building or filtering **[focused scenarios](/guides/focused-scenarios)**
 - Direct links to a hidden client (`/case-link/...`). Opening one redirects to the Simulations page instead of the client.
+- Starting a practice session. A student can't start practice with a hidden client by any route. Sessions started from an assignment aren't affected, so a client hidden from practice can still be used in an assignment.
 
 ## How visibility is resolved
 
-- **No program membership means the full catalog.** Students who don't belong to a program, or whose programs are all unrestricted, see everything, exactly as before.
+- **No program membership usually means the full catalog.** Students who don't belong to a program, or whose programs are all unrestricted, see everything. The exception: a student with no program membership whose email domain belongs to a restricted program gets that program's restrictions.
 - **Multiple programs combine permissively.** If you belong to several programs, a client is visible when *any* of your programs shows it. Joining an additional program never shrinks your catalog.
 - **School admins always see the full catalog**, regardless of program settings.
 
