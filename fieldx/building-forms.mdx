@@ -32,7 +32,7 @@ Click **Duplicate** on a question card to add a copy, including its choices, row
 | **Signatures** | Add fields for student, site supervisor, or faculty signatures |
 | **Rating scales** | Likert scales or custom rating matrices for evaluations |
 | **Date & time** | Date pickers and time log entries. See [Date questions](#date-questions) |
-| **File upload** | Let users attach documents or PDFs. In the question settings, choose **Documents, images and zip folders** to also accept `.zip` files (25 MB limit, same as documents). Choose **Audio** to accept MP3, M4A, WAV, AAC, and OGG recordings (2 GB limit, same as video), with a built-in player for reviewers |
+| **File upload** | Let users attach documents or PDFs. In the question settings, choose **Documents, images and zip folders** to also accept `.zip` files (25 MB limit, same as documents). Choose **Audio** to accept MP3, M4A, WAV, AAC, and OGG recordings, with a built-in player for reviewers. Video and audio uploads always allow up to 2 GB, so the size box applies to documents only |
 | **Section headers** | Organize long forms with clear headings and dividers |
 | **Accumulate numbers** | Auto-calculated field that totals numeric answers from earlier questions |
 
@@ -63,6 +63,10 @@ In a date question's settings, use **Allowed dates** to limit answers:
 - **Today or later (no past dates)**
 
 SimCare checks the limit when the person picks a date and again when they submit. Turn on **Fill in automatically with the date the form is completed** to fill the date in for the respondent instead.
+
+### Month and year only
+
+Check **Month and year only** to ask for a month and a year with no day, such as an agreement start date. The person answering picks a month and a year from two lists, and the answer shows as, for example, "September 2026" on review screens, the PDF, and the CSV export. **Allowed dates** works by month, so the current month passes either limit. Month-only questions are never prefilled from other forms.
 
 ## Field properties
 
