@@ -68,6 +68,12 @@ SimCare checks the limit when the person picks a date and again when they submit
 
 Check **Month and year only** to ask for a month and a year with no day, such as an agreement start date. The person answering picks a month and a year from two lists, and the answer shows as, for example, "September 2026" on review screens, the PDF, and the CSV export. **Allowed dates** works by month, so the current month passes either limit. Month-only questions are never prefilled from other forms.
 
+### End date after start date
+
+To make sure an end date comes after its start date, open the end date question's settings and pick the start date question under **End date for**. The list shows date questions placed earlier in the form. On a form with several signers, it shows only those answered by the same signer.
+
+An end date on the same day as the start date isn't accepted. If either question is month and year only, the same month isn't accepted. The person answering sees "End date must be after the start date." and can't submit until they fix it.
+
 ## Field properties
 
 Click any field to customize:
