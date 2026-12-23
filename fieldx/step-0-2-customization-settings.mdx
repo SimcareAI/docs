@@ -101,7 +101,7 @@ The clearance process determines what students must complete before they can log
 1. **Choose Track** — pick their student track
 2. **Review Agreements** — read and sign program agreements
 3. **Select Sites** — pick an established site or request a new one
-4. **Add Supervisors** — provide a supervisor's name, email, and credentials (triggers the supervisor invite email)
+4. **Add Supervisors** — provide a supervisor's name, email, and, unless your program turns those questions off, experience and credentials (triggers the supervisor invite email)
 5. **Upload Insurance** — upload a liability insurance form
 6. **Final Review** — submit for Program Admin approval
 
@@ -169,7 +169,8 @@ Program-wide behavior toggles:
 - **Notice at the bottom of clearance pages** (under **Clearance & Re-Clearance**) — optional plain text shown in a box at the bottom of every clearance page a student sees, such as a deadline reminder. Use **Show the clearance notice only for these levels** to limit it to certain levels. Leave the text blank to show no box.
 - **Start button text** (under **Applications**) — renames the **Start New Application** button students use to begin their next clearance, and the heading of the dialog it opens. Leave it blank to keep **Start New Application**.
 - **Student document folders** (under **Document Center**) — add named folders to every current and future student profile, such as one for site supervisor correspondence. Folders appear on the student's **Documents** tab for program staff only, and files stay with the student across all terms. Each file can be up to 4 MB. You can add folders, but you can't rename or remove one after saving.
-- **School counseling supervisor details** (under **Sites**) — when on, a school counseling student who invites a new supervisor during clearance also provides the supervisor's phone number, degree, degree discipline, and whether they work at the school. The experience question asks for a minimum of 2 years of pertinent professional experience as a School Counselor.
+- **Ask students about a new supervisor's qualifications** (under **Sites**) — when on, a student who invites a new supervisor during clearance must say whether the supervisor has more than 2 years of experience and give their license or credentials. When off, the student enters only the supervisor's name, email, and an optional note. On by default.
+- **School counseling supervisor details** (under **Sites**) — when on, a school counseling student who invites a new supervisor during clearance also provides the supervisor's phone number, degree, degree discipline, and whether they work at the school. The experience question asks for a minimum of 2 years of pertinent professional experience as a School Counselor. It has no effect while **Ask students about a new supervisor's qualifications** is off.
 
 ### Ask AI for settings
 
@@ -181,7 +182,7 @@ Choose which changes require a student to redo the clearance flow. Existing clea
 
 - **Placement level changes** — when on, moving a student to a new level (for example Practicum → Internship) re-locks that student until they redo clearance for the new level.
 - **Track changes** — when on, moving a student to a new track type (for example CODAC → Clinical Mental Health) re-locks that student until they redo clearance for the new track. See [Changing a student's track](/fieldx/step-1-adding-managing-faculty-students#changing-a-students-track).
-- **New term starts** — when on, students are automatically prompted to redo clearance at the start of each new term. Students who are already in an active Practicum or Internship placement are **not** blocked — they see a red dot on their **Clearance Tasks** button as a reminder, but can keep logging hours and accessing their placement. Students who are between placements (for example, cleared for a future term but not yet placed) are blocked until they complete the new term's clearance.
+- **New term starts** — when on, students are automatically prompted to redo clearance at the start of each new term. Students who are already in an active Practicum or Internship placement are **not** blocked — they see a red dot on their **Clearance Tasks** button as a reminder, but can keep logging hours and accessing their placement. Students who are between placements (for example, cleared for a future term but not yet placed) are blocked until they complete the new term's clearance. If two terms have the same start and end dates, a student approved for one isn't asked to redo clearance for the other.
 
 Level and track changes always block until re-clearance is complete. Term changes only block students who are not currently in an active placement.
 

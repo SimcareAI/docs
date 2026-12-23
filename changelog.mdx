@@ -3,6 +3,32 @@ title: "Changelog"
 description: "New features, updates, and fixes shipped to SimCare."
 ---
 
+<Update label="December 22, 2026">
+
+## New features
+
+- **End dates that must follow a start date.** In the form builder, a date question's new **End date for** setting links it to an earlier start date question. An end date on or before the start date is refused, and month-and-year questions compare by month. See [Building forms](/fieldx/building-forms#end-date-after-start-date).
+- **Shorter form for inviting a supervisor.** Program admins can turn off **Ask students about a new supervisor's qualifications**. Students inviting a new supervisor during clearance then enter only the supervisor's name, email and an optional note. The setting is on by default. See [Customization settings](/fieldx/step-0-2-customization-settings#settings).
+
+## Updates
+
+- **Printed name required with a signature.** A required signature block now needs a printed name as well as a signature before a form can be submitted. Clearance agreements are checked too, and a student with a missing name or signature is asked to sign again. Forms already submitted aren't affected.
+- **Shorter Benchmark intake form.** The form programs fill in before Benchmark is set up is now six short screens. Only a name and an email are required, and you can skip screens, send what you have, and add more later with the same link.
+- **Larger client video in more sessions.** More sessions with a moving client face now use the full-size video screen, with your own camera view and the controls on top of the video. Worksheet cases keep their own layout.
+
+## Bug fixes
+
+- **Voice sessions with no client response.** Fixed a service problem on December 22 that made some voice sessions with AI clients fail.
+- **Approvals made at the same moment.** When two people approve or reject the same report at the same moment, both decisions are now saved. Before, one could be lost.
+- **Signing reports when a site is listed twice.** Students can now sign a report when their program has two site records with the same name.
+- **Reports for students in two cohorts.** A report assigned to individual students from a cohort's page now goes to that cohort, even when a student also belongs to another one. See [Assigning a form or report](/fieldx/step-4-create-assign-tasks#assigning-a-form-or-report).
+- **Clearance for terms with the same dates.** Students approved for one term are no longer asked to redo clearance for another term with the same start and end dates, which blocked them from logging hours. See [Customization settings](/fieldx/step-0-2-customization-settings#re-clearance-requirements).
+- **Signing again after a signature is removed.** When staff remove a signer's response, the emailed signing link no longer shows the old signature, so the signer knows to sign again.
+- **Review button on clearance forms.** After everyone finishes a clearance form, the button reads **Review** when the form can't be edited and **Review / Edit** when it can. The step's help guide matches. See [Reviewing and editing your submission](/fieldx/students/step-1-getting-started-and-clearance-tasks#reviewing-and-editing-your-submission).
+- **Try assignment in Safari.** **Try assignment** on a case no longer shows an error and returns to the course in Safari. See [Creating assignments](/simulations/creating-assignments#trying-an-assignment).
+
+</Update>
+
 <Update label="December 21, 2026">
 
 ## Bug fixes
