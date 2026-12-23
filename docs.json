@@ -6,6 +6,7 @@
   "seo": {
     "indexing": "navigable",
     "metatags": {
+      "canonical": "https://simcare.ai/docs",
       "og:site_name": "SimCare"
     },
     "organization": {
