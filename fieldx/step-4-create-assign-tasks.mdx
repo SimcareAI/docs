@@ -67,7 +67,7 @@ Click the actions menu (⋯) on any row and choose **Assign**.
 The **Assign** modal has two tabs:
 
 - **Create** — make a new assignment from this template
-- **Current** — view existing assignments using this template
+- **Already assigned** — view existing assignments using this template
 
 In the Create tab, pick the assignment target:
 
@@ -77,6 +77,18 @@ In the Create tab, pick the assignment target:
 ![Assignment Pop-up](/images/create_assign_5.png)
 
 Then set a due date and (optionally) make it recurring. See [Setting up recurring tasks](/fieldx/setting-up-recurring-tasks) for the full schedule options.
+
+### Setting the day a form opens
+
+When you assign a multi-person form to cohorts once, you can also set **Opens on**. The form stays out of everyone's tasks until midnight Eastern on that day. Leave it empty to open the form now.
+
+- The open date must be on or before the due date.
+- SimCare doesn't send an email when the form opens.
+- Students who join the cohort later get the same open date.
+
+The **Already assigned** tab shows the open date, and **Not open yet** until that day. To change the date, edit the assignment. Once someone has started the form, you can't move the date to a later day.
+
+### Conflicts and additional copies
 
 If a student has a conflicting assignment (e.g., same form already assigned), the modal surfaces a conflict dialog so you can resolve it.
 
@@ -132,7 +144,7 @@ Each row in the table has actions for:
 
 ## Editing an existing assignment
 
-To change just the due date of an already-emitted assignment (or to adjust who's on a multi-signer form), open the assignment row inline and click **Edit**. The dedicated edit page lets you change the due date and, for multi-person assignments tied to a cohort, exclude specific student/supervisor pairs.
+To change just the due date of an already-emitted assignment (or to adjust who's on a multi-signer form), open the assignment row inline and click **Edit**. The dedicated edit page lets you change the due date, the **Opens on** date of a one-time multi-person cohort form, and, for multi-person assignments tied to a cohort, exclude specific student/supervisor pairs.
 
 ## Editing a form template after it's been assigned
 

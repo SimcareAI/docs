@@ -170,7 +170,22 @@ Program-wide behavior toggles:
 - **Start button text** (under **Applications**) — renames the **Start New Application** button students use to begin their next clearance, and the heading of the dialog it opens. Leave it blank to keep **Start New Application**.
 - **Student document folders** (under **Document Center**) — add named folders to every current and future student profile, such as one for site supervisor correspondence. Folders appear on the student's **Documents** tab for program staff only, and files stay with the student across all terms. Each file can be up to 4 MB. You can add folders, but you can't rename or remove one after saving.
 - **Ask students about a new supervisor's qualifications** (under **Sites**) — when on, a student who invites a new supervisor during clearance must say whether the supervisor has more than 2 years of experience and give their license or credentials. When off, the student enters only the supervisor's name, email, and an optional note. On by default.
+- **Send a form to new sites** (under **Sites & Supervisor Requests**) — emails a form you choose to a person at any site a student requests that isn't approved yet. See [Sending a form to new sites](#sending-a-form-to-new-sites).
 - **School counseling supervisor details** (under **Sites**) — when on, a school counseling student who invites a new supervisor during clearance also provides the supervisor's phone number, degree, degree discipline, and whether they work at the school. The experience question asks for a minimum of 2 years of pertinent professional experience as a School Counselor. It has no effect while **Ask students about a new supervisor's qualifications** is off.
+
+### Sending a form to new sites
+
+Use **Send a form to new sites** to collect information from a site before you approve it. When a student requests a site that isn't approved yet, they enter the name and email of the person at the site who should fill out the form, and SimCare emails it to that person. The student can't select supervisors in clearance until you approve the site.
+
+To set it up:
+
+1. In the form builder, set who fills out the form to **Multiple people**, choose **External signers only**, and add one external signer. Only forms set up this way appear in the list.
+2. In **Program Settings → Settings**, find **Send a form to new sites** and click **Choose a form**.
+3. Under **Tracks**, check the tracks that use this form. Leave all of them unchecked to use it for every track that doesn't have its own form. Click **Add another form** to use a different form for other tracks.
+4. If one answer means the site is saying no, pick it under **Which answer means the site says no?** A student whose site gives that answer is told the site declined and to choose another one.
+5. Click **Save**.
+
+The admins selected under [Notification Recipients](/fieldx/notification-settings#notification-recipients) are emailed when a site completes or declines the form. If no one is selected, all program admins are emailed. To review the answers, see [Approving new site requests](/fieldx/step-2-managing-established-sites#approving-new-site-requests).
 
 ### Ask AI for settings
 

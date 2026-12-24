@@ -3,6 +3,31 @@ title: "Changelog"
 description: "New features, updates, and fixes shipped to SimCare."
 ---
 
+<Update label="December 23, 2026">
+
+## New features
+
+- **Send a form to new sites.** Program admins can choose a form that SimCare emails to a site when a student requests one that isn't approved yet. You can use a different form for each track and pick the answer that means the site says no. Admins are emailed when the site completes or declines the form, and students can't select supervisors until the site is approved. See [Customization settings](/fieldx/step-0-2-customization-settings#sending-a-form-to-new-sites).
+- **Set the day a form opens.** When you assign a multi-person form to cohorts, the new **Opens on** date keeps it out of everyone's tasks until that day. You can change the date later, but not to a later day once someone has started the form. See [Creating and assigning tasks](/fieldx/step-4-create-assign-tasks#setting-the-day-a-form-opens).
+
+## Updates
+
+- **Shorter site requests for students.** Requesting a new site is now three steps: search, basic information, and review. Students no longer fill in site details, internship details or application requirements, and staff can still edit those fields. Errors now show above the buttons instead of off screen. See [Managing site information](/fieldx/students/step-5-my-sites#requesting-a-new-site).
+- **Change the contact at a new site.** If your program sends a form to new sites, you can correct the contact's name or email with **Change contact** until the site responds. Links sent to the earlier address stop working. See [Clearance tasks](/fieldx/students/step-1-getting-started-and-clearance-tasks#if-your-program-sends-a-form-to-new-sites).
+- **Site form kept in Documents.** The form a new site filled out stays at the top of the site's **Documents** tab after approval, with a PDF of the answers. See [Site Details & Documents](/fieldx/site-details-and-documents#documents).
+- **Common issues list on clearance forms.** **Help** on a clearance form step now opens a list of common questions, so you can go straight to yours. See [Common signer issues](/fieldx/students/step-1-getting-started-and-clearance-tasks#common-signer-issues).
+- **Faster Overview and Tasks.** The FieldX **Overview** and **Tasks** list load with less waiting for program staff.
+
+## Bug fixes
+
+- **AI chat and client generation.** Chat with Feedback, instructor chat, and generating clients and group cases keep working when an outside service SimCare uses is unavailable.
+- **Students missing from the Overview in large programs.** In programs with thousands of students, the **Overview** now loads students outside the selected list who have tasks or a started application.
+- **Signer prompt that couldn't be closed.** When a form has no site supervisor yet, only the student is asked to name one. Faculty and other signers no longer get a prompt they can't save or close.
+- **Unfinished table questions on edited forms.** If a form was edited after someone started it, the check for unfinished table rows now uses the version they were given.
+- **Error when an agreement doesn't load.** If the signing service doesn't answer in time, students now see a message asking them to press **Retry** instead of a technical error.
+
+</Update>
+
 <Update label="December 22, 2026">
 
 ## New features
@@ -18,6 +43,7 @@ description: "New features, updates, and fixes shipped to SimCare."
 
 ## Bug fixes
 
+- **Opening reports and agreements to sign.** Fixed a problem on December 22 that stopped students from opening or signing hours reports and agreements.
 - **Voice sessions with no client response.** Fixed a service problem on December 22 that made some voice sessions with AI clients fail.
 - **Approvals made at the same moment.** When two people approve or reject the same report at the same moment, both decisions are now saved. Before, one could be lost.
 - **Signing reports when a site is listed twice.** Students can now sign a report when their program has two site records with the same name.
