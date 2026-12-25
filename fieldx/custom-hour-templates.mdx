@@ -36,6 +36,14 @@ Sections organize the template; the activities at the ends of the structure are 
 
 For the last example, also select **University supervision** on the activity. Naming an activity “University” or “Group” alone does not enable the faculty-supervised workflow.
 
+### Have faculty sign indirect hours
+
+Some indirect hours, such as an internship class, happen with program faculty instead of at a placement site. To have faculty sign them, select **Signed by program faculty** on the indirect activity.
+
+Students then log that activity with a cohort and a program faculty member, with no placement site, and the faculty member signs the hours. The hours stay indirect. They don't add to supervision totals, and **University supervision counts toward required hours** doesn't affect them.
+
+Direct activities don't have this option.
+
 ### Move a section or group
 
 Use the up and down arrows to reorder items within their section. To put a group under a different section, or to make it a top-level section, click its **Move** action, choose a destination, and click **Move**.
@@ -142,6 +150,7 @@ Site-supervised entries follow their site document's required signing chain. A r
 | --- | --- |
 | Students cannot find the custom activity | Confirm the template is assigned to the cohort they selected. |
 | The activity still asks for a placement site | Confirm it is a supervision activity and its **University supervision** checkbox is selected. A name alone is insufficient. |
+| An indirect activity led by faculty asks for a placement site | Confirm **Signed by program faculty** is selected on the activity. |
 | University supervision is disabled | Select a cohort, check its term dates, and resolve the student's faculty assignment. |
 | University hours appear but do not increase required-hour progress | Check **University supervision counts toward required hours**. |
 | A group activity appears under Other supervision in reports | Check **Supervision activity classification**. |
@@ -153,7 +162,7 @@ Template cards show usage, status, and a read-only **Preview**. Use **Duplicate*
 
 Once logged entries depend on a template, safe-edit restrictions protect historical records. You can still rename activities, update definitions, and add activities or sections. Existing sections and activities cannot be deleted, existing activities cannot move into a different top-level section, and top-level section names are locked.
 
-A used activity's **University supervision** classification is also locked. Create a new activity for a different classification. Duplicating a template preserves its activity identities, so a copy is not a way to reclassify historical activity types.
+A used activity's **University supervision** classification is also locked. Create a new activity for a different classification. The same applies to **Signed by program faculty** on indirect activities: once a template is in use, the option no longer appears on existing activities that don't have it selected. Duplicating a template preserves its activity identities, so a copy is not a way to reclassify historical activity types.
 
 For a larger redesign, duplicate the template and assign the revised copy to future cohorts.
 
