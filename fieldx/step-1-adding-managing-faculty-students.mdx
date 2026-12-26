@@ -51,7 +51,7 @@ How it works:
 
 Two guardrails protect against accidental re-enrollment:
 
-- If you previously **removed** a student from your program (via the bulk **Remove** action), they are never re-enrolled by domain match — you must add them back explicitly.
+- If you previously **removed** a student from your program (via the bulk **Remove** action), they are never re-enrolled by domain match — you must add them back explicitly, for example with **Reinstate** under [Removed members](#reinstating-removed-members).
 - If a student is already an active or inactive member of any other program, domain-based enrollment is skipped so they aren't silently moved between programs.
 
 ### Shared domains: the program chooser
@@ -96,7 +96,7 @@ You can select more than one student before choosing **Assign Track** if a whole
 
 ### Re-clearance after a placement change
 
-If your program has **Placement level changes** or **Track changes** enabled under [Customization → Settings → Re-clearance requirements](/fieldx/step-0-2-customization-settings#re-clearance-requirements), reassigning a student to a new level (for example Practicum → Internship) or a new track type (for example CODAC → Clinical Mental Health) automatically re-locks that student's Field Experience until they redo the clearance flow for the new placement.
+If your program has **Require clearance again after a level change** or **Require clearance again after a track change** on under [Customization → Settings → Re-clearance requirements](/fieldx/step-0-2-customization-settings#re-clearance-requirements), reassigning a student to a new level (for example Practicum → Internship) or a new track type (for example CODAC → Clinical Mental Health) automatically re-locks that student's Field Experience until they redo the clearance flow for the new placement.
 
 What happens when it fires:
 
@@ -119,6 +119,14 @@ Student rows provide **View Profile**, **View as Student**, and removal actions.
 - **View Profile** — open the full Student Details modal (Overview, Insights, Sites, Timesheet, Learning Contract, Journal, Documents, Run Report)
 - **View as Student** — impersonate the student read-only for up to one hour ([more →](/fieldx/view-as-student))
 - **Remove** — remove from program
+
+## Reinstating removed members
+
+Removing a member keeps their history. To see everyone who was removed, select **Removed members** on the **Members** tab.
+
+The list shows each person's name, email and role, plus when they were removed and by whom, newest first. Use **Search by name or email** to find someone.
+
+Select **Reinstate** next to a member to restore their access with the role they had. They leave the removed list and appear back on the roster.
 
 ## Switching a user's role
 

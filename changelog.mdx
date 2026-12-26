@@ -3,6 +3,145 @@ title: "Changelog"
 description: "New features, updates, and fixes shipped to SimCare."
 ---
 
+<Update label="December 25, 2026">
+
+## New features
+
+- **Simpler Program Settings.** The **Settings** tab now opens on eight groups, with search and plainer names. **Learn more** explains each setting. Your changes wait in a bar until you click **Save changes**, and FieldX asks before you leave with unsaved changes. Every setting keeps its current value, and searching for an old name still finds it. See [Customization settings](/fieldx/step-0-2-customization-settings#settings).
+- **Sign reports without logging in.** The **Review and sign** button in report signature emails now opens a signing page for supervisors and faculty with no login. The link works for 14 days and covers every report waiting for you. See [Approval via email](/fieldx/site/step-3-signing-off-on-hours#approval-via-email).
+- **Short help clips in FieldX.** A **?** beside 24 features opens a short explanation and a silent clip of the steps. You'll find them on student, supervisor, faculty, and admin screens.
+- **Reminder and schedule questions in Ask AI.** Ask AI can tell you which reminders were sent, to whom, and when. It can also list a cohort's repeating reports and forms. See [Ask AI](/fieldx/coordinator-ask-ai#ask-about-your-program).
+
+## Updates
+
+- **Clearer report signature emails.** The email that asks for a signature now names the student, period, hours, site, and school, and lists a supervisor's other waiting reports. It says **Reminder** only when someone asked again. Reports finished within a few minutes of each other reach a supervisor as one email. See [Approval via email](/fieldx/site/step-3-signing-off-on-hours#approval-via-email).
+- **Clearer clearance form steps.** Each form step now says who has the form and what happens next. **Need help?** replaces the earlier help windows and shows only what applies to your form, including whether you can still change an answer. See [Common signer issues](/fieldx/students/step-1-getting-started-and-clearance-tasks#common-signer-issues).
+- **Safer cohort copies in Ask AI.** Draft cards show which cohort the students come from. If students look swapped between cohorts, you confirm or skip each one before approving. See [Review proposed admin changes](/fieldx/coordinator-ask-ai#review-proposed-admin-changes).
+- **Faster client picker for case assignments.** The client list loads much less data, and search, filters, **Student choice**, and **Follow-up** are in one toolbar. If something doesn't load, you can select **Try again**. The course builder uses the same picker. See [Creating assignments](/simulations/creating-assignments#case-assignments).
+- **Clearer message in Canvas Student View.** Opening SimCare from Canvas's Student View now explains why it can't sign you in and what to do instead. See [Testing as a student](/simulations/canvas-lti-integration#testing-as-a-student).
+
+## Bug fixes
+
+- **Signers emailed too early.** Changing a signer whose turn hasn't come no longer emails them right away. SimCare emails them when it's their turn. See [Fixing signers after you submit](/fieldx/students/step-1-getting-started-and-clearance-tasks#fixing-signers-after-you-submit).
+- **Outdated answers on shared questions.** A form with questions that several signers can edit now waits for the latest answers before you can fill it out or sign it. If they don't load, you can select **Try again**.
+- **Signer emails that fail.** If SimCare can't email a clearance signer, the message now says that nothing was sent and whether trying again can help.
+- **Answers on forms that only others sign.** Students no longer receive these answers on the form page or in the PDF, unless staff choose **Show to student**.
+- **Missing signature message.** When a form can't be submitted, the message now says if you still need to add a signature or your printed name.
+- **Outside signers in PDFs.** A form's PDF now includes the name and email of a signer from outside SimCare.
+- **Offers Ask AI couldn't complete.** Ask AI no longer offers changes it can't make, such as moving a due date.
+- **Saving assignments on a phone.** **Save Changes** in the case assignment window now stays reachable on small screens.
+
+</Update>
+
+<Update label="December 24, 2026">
+
+## New features
+
+- **School districts for school counseling students.** Program admins can turn on **Show the school district to school counseling students**. Those students then see each school's district while choosing a site and can enter it when proposing a new one. The district is the site's group, and the setting is off by default. See [Customization settings](/fieldx/step-0-2-customization-settings#settings).
+
+## Bug fixes
+
+- **False "background noise" replies in group cases.** Clients in a group case should no longer ask you to repeat yourself because of background noise when nothing is wrong with your audio. If a reply can't be used, SimCare asks for a new one first. See [Talking to the avatar](/simulations/talking-to-the-avatar#group-cases).
+- **Faculty-only forms stay closed to students.** A student can no longer open a form about them that only faculty complete, unless staff choose **Show to student**.
+
+</Update>
+
+<Update label="December 23, 2026">
+
+## New features
+
+- **Send a form to new sites.** Program admins can choose a form that SimCare emails to a site when a student requests one that isn't approved yet. You can use a different form for each track and pick the answer that means the site says no. Admins are emailed when the site completes or declines the form, and students can't select supervisors until the site is approved. See [Customization settings](/fieldx/step-0-2-customization-settings#sending-a-form-to-new-sites).
+- **Set the day a form opens.** When you assign a multi-person form to cohorts, the new **Opens on** date keeps it out of everyone's tasks until that day. You can change the date later, but not to a later day once someone has started the form. See [Creating and assigning tasks](/fieldx/step-4-create-assign-tasks#setting-the-day-a-form-opens).
+- **Faculty signing for indirect hours.** In the hour template builder, indirect activities such as an internship class have a new **Signed by program faculty** checkbox. Students log those hours with a faculty member, who signs them, and they still count as indirect, not supervision. See [Custom hour templates](/fieldx/custom-hour-templates#have-faculty-sign-indirect-hours).
+
+## Updates
+
+- **Shorter site requests for students.** Requesting a new site is now three steps: search, basic information, and review. Students no longer fill in site details, internship details or application requirements, and staff can still edit those fields. Errors now show above the buttons instead of off screen. See [Managing site information](/fieldx/students/step-5-my-sites#requesting-a-new-site).
+- **Change the contact at a new site.** If your program sends a form to new sites, you can correct the contact's name or email with **Change contact** until the site responds. Links sent to the earlier address stop working. See [Clearance tasks](/fieldx/students/step-1-getting-started-and-clearance-tasks#if-your-program-sends-a-form-to-new-sites).
+- **Site form kept in Documents.** The form a new site filled out stays at the top of the site's **Documents** tab after approval, with a PDF of the answers. See [Site Details & Documents](/fieldx/site-details-and-documents#documents).
+- **Common issues list on clearance forms.** **Help** on a clearance form step now opens a list of common questions, so you can go straight to yours. See [Common signer issues](/fieldx/students/step-1-getting-started-and-clearance-tasks#common-signer-issues).
+- **Faster Overview and Tasks.** The FieldX **Overview** and **Tasks** list load with less waiting for program staff.
+
+## Bug fixes
+
+- **AI chat and client generation.** Chat with Feedback, instructor chat, and generating clients and group cases keep working when an outside service SimCare uses is unavailable.
+- **Students missing from the Overview in large programs.** In programs with thousands of students, the **Overview** now loads students outside the selected list who have tasks or a started application.
+- **Signer prompt that couldn't be closed.** When a form has no site supervisor yet, only the student is asked to name one. Faculty and other signers no longer get a prompt they can't save or close.
+- **Unfinished table questions on edited forms.** If a form was edited after someone started it, the check for unfinished table rows now uses the version they were given.
+- **Error when an agreement doesn't load.** If the signing service doesn't answer in time, students now see a message asking them to press **Retry** instead of a technical error.
+
+</Update>
+
+<Update label="December 22, 2026">
+
+## New features
+
+- **End dates that must follow a start date.** In the form builder, a date question's new **End date for** setting links it to an earlier start date question. An end date on or before the start date is refused, and month-and-year questions compare by month. See [Building forms](/fieldx/building-forms#end-date-after-start-date).
+- **Shorter form for inviting a supervisor.** Program admins can turn off **Ask students about a new supervisor's qualifications**. Students inviting a new supervisor during clearance then enter only the supervisor's name, email and an optional note. The setting is on by default. See [Customization settings](/fieldx/step-0-2-customization-settings#settings).
+
+## Updates
+
+- **Printed name required with a signature.** A required signature block now needs a printed name as well as a signature before a form can be submitted. Clearance agreements are checked too, and a student with a missing name or signature is asked to sign again. Forms already submitted aren't affected.
+- **Shorter Benchmark intake form.** The form programs fill in before Benchmark is set up is now six short screens. Only a name and an email are required, and you can skip screens, send what you have, and add more later with the same link.
+- **Larger client video in more sessions.** More sessions with a moving client face now use the full-size video screen, with your own camera view and the controls on top of the video. Worksheet cases keep their own layout.
+
+## Bug fixes
+
+- **Opening reports and agreements to sign.** Fixed a problem on December 22 that stopped students from opening or signing hours reports and agreements.
+- **Voice sessions with no client response.** Fixed a service problem on December 22 that made some voice sessions with AI clients fail.
+- **Approvals made at the same moment.** When two people approve or reject the same report at the same moment, both decisions are now saved. Before, one could be lost.
+- **Signing reports when a site is listed twice.** Students can now sign a report when their program has two site records with the same name.
+- **Reports for students in two cohorts.** A report assigned to individual students from a cohort's page now goes to that cohort, even when a student also belongs to another one. See [Assigning a form or report](/fieldx/step-4-create-assign-tasks#assigning-a-form-or-report).
+- **Clearance for terms with the same dates.** Students approved for one term are no longer asked to redo clearance for another term with the same start and end dates, which blocked them from logging hours. See [Customization settings](/fieldx/step-0-2-customization-settings#re-clearance-requirements).
+- **Signing again after a signature is removed.** When staff remove a signer's response, the emailed signing link no longer shows the old signature, so the signer knows to sign again.
+- **Review button on clearance forms.** After everyone finishes a clearance form, the button reads **Review** when the form can't be edited and **Review / Edit** when it can. The step's help guide matches. See [Reviewing and editing your submission](/fieldx/students/step-1-getting-started-and-clearance-tasks#reviewing-and-editing-your-submission).
+- **Try assignment in Safari.** **Try assignment** on a case no longer shows an error and returns to the course in Safari. See [Creating assignments](/simulations/creating-assignments#trying-an-assignment).
+
+</Update>
+
+<Update label="December 21, 2026">
+
+## Bug fixes
+
+- **Client Builder builds that failed at the last step.** Building a custom client no longer fails at the publishing step when an outside service SimCare uses is unavailable. See [Client builder](/simulations/client-builder).
+
+</Update>
+
+<Update label="December 20, 2026">
+
+## New features
+
+- **Removed members list with Reinstate.** Select **Removed members** on the program **Members** tab to see everyone removed from the program, with when they were removed and by whom. Select **Reinstate** to restore a member's access with the role they had. See [Reinstating removed members](/fieldx/step-1-adding-managing-faculty-students#reinstating-removed-members).
+
+## Updates
+
+- **Approval checkpoint for two-part clearance.** In the clearance step editor, choose **Approval checkpoint** from the **Add Step** menu and drag it into place. Every step below it is approved in part 2, including **Agreements**, **Sites**, **Supervisors** and **Liability**, not only form steps. The administrator progress view groups each student's steps into **Part 1** and **Part 2**. See [Customization settings](/fieldx/step-0-2-customization-settings#customizing-the-process).
+- **Read and acknowledge step.** The **Checkpoint** step type in the **Add Step** menu is now called **Read and acknowledge**, and new steps of this type start with the title **Before You Continue**. See [Customization settings](/fieldx/step-0-2-customization-settings#customizing-the-process).
+
+## Bug fixes
+
+- **Already-signed student reports sync.** A student who had already signed a report in the signing window can now have that signature picked up, so the report no longer shows as waiting for them.
+- **Report signing tasks in large programs.** Report signing tasks no longer go missing from **Action Items** for faculty and supervisors in programs with many reports.
+
+</Update>
+
+<Update label="December 19, 2026">
+
+## New features
+
+- **Vital statistics copy sheet in Benchmark.** The **Vital statistics report** card under **More** > **Exports** now opens a sheet of the figures for the yearly CACREP Vital Statistics Survey, in the survey's order, for the open program and one academic year. Figures come from your program's own Benchmark reports and are ready to copy. A figure the reports don't give shows as missing, never zero, with a link to where you enter it, and a completion rate whose cohort window is still open reads **Not due yet**. Program admins of the open Benchmark program can use it.
+- **Send supervisor-only clearance forms to supervisors added later.** A clearance form step that only a site supervisor signs has a new **Also send to supervisors added later** option. When it's on, every supervisor linked to an approved student who doesn't have a copy yet gets the form by email. It's off by default. See [Customization settings](/fieldx/step-0-2-customization-settings#customizing-the-process).
+
+## Updates
+
+- **Withdrawn consent deletes the video file right away.** When a client's consent is withdrawn from a Meet recording, the stored video file is now deleted at that point along with the recording. A file that's still uploading is removed by the hourly cleanup. See [Privacy & security](/meet/privacy-and-security).
+
+## Bug fixes
+
+- **Student names on the cohort progress grid.** Student names across the top of the cohort **Overview** grid are now written diagonally on two lines, so they no longer break mid-word, and student columns are narrower. See [Set up cohorts](/fieldx/step-3-set-up-cohorts#overview-sub-tab).
+
+</Update>
+
 <Update label="December 18, 2026">
 
 ## New features

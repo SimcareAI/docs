@@ -32,6 +32,8 @@ To group several sites at once, select **New group** at the top right, name the 
 
 Select **Edit group** on a group's row to rename it, merge it into another group, or select **Ungroup sites**.
 
+If you turn on **Show the school district to school counseling students** in [program settings](/fieldx/step-0-2-customization-settings#settings), a site's group is also what those students see as its **School district**. When a student enters a district on a new site request, it shows as the site's group.
+
 ## Approving new site requests
 
 Click any row in the **Pending** sub-tab to open the **Site Details** modal. You can:
@@ -42,14 +44,16 @@ Click any row in the **Pending** sub-tab to open the **Site Details** modal. You
 
 If your program uses a custom propose-site form, the pending list and **Site Details** also show the student's answers, such as the site type, whether the site is **Remote**, **In Person**, or **Hybrid**, and a link to application materials.
 
+If your program [sends a form to new sites](/fieldx/step-0-2-customization-settings#sending-a-form-to-new-sites), the request also shows that form: who it was sent to, its status, and the site's answers. Click **Open PDF** to open the answers as a PDF. You can approve or reject the request at any time, even if the site hasn't responded. If the site declines, the request stays open until you reject it.
+
 To give a rejected request a second look, click the reopen icon on its row. The request goes back to **Pending** for review.
 
-If more than one student requested the same site, they share a single pending request. Approving it activates the site for every student who joined. Rejecting it rejects all of them. If **Require approval for established sites** is on, the students who joined stay pending after you approve the site, so you can review each one individually.
+If more than one student requested the same site, they share a single pending request. Approving it activates the site for every student who joined. Rejecting it rejects all of them. If **Students need approval to add sites you already use** is on, the students who joined stay pending after you approve the site, so you can review each one individually.
 
 ![Site Approval Actions](/images/established_sites_coord_3.png)
 
 <Tip>
-  In **Program Settings → Settings**, review both **Auto-Approve Site Requests** and **Require approval for established sites**. Requiring approval takes precedence: an established-site request still waits for review when that requirement is enabled.
+  In **Program Settings → Settings → Sites**, review both **Approve new sites automatically** and **Students need approval to add sites you already use**. The first covers only new sites, and the second covers only sites already on your list.
 
   You can also change these settings from the **Sites** tab: click the settings icon next to **Export** to open **Site & supervisor requests**. Click **All program settings** at the bottom of the window to open the full settings page.
 </Tip>
