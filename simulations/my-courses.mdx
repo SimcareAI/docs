@@ -63,7 +63,7 @@ Click the card itself (not the menu) to open the class. Inside you have four tab
 | **Assignments** | Create, publish, and grade work. See [Creating assignments](/simulations/creating-assignments) |
 | **Members** | Students and co-instructors — invite, remove, change role |
 | **Analytics** | Completion, grades, and competency performance |
-| **Settings** | Defaults for new case assignments in this class |
+| **Settings** | New case assignments, what students can do, emails to students, and archiving |
 
 <Tip>
   Canvas-connected classes still live here. Roster sync and SpeedGrader grading are covered in [Canvas LTI integration](/simulations/canvas-lti-integration).
@@ -108,12 +108,33 @@ Click the trash control on their row. They lose access to the class. Their submi
 
 ## Settings
 
-Open a class → **Settings**. These are **defaults for new case assignments** — you can still override most of them on an individual assignment.
+Open a class → **Settings**. Click **Save changes** in the bar at the bottom after you change anything. If you leave with unsaved changes, SimCare asks first. **Learn more** beside a setting explains what it does and doesn't do.
 
 | Setting | What it does |
 | --- | --- |
-| **Require Video for Assignments** | New case assignments require the camera by default |
-| **Allow Students to Archive Attempts** | New case assignments let students archive attempts they don't want graded. Once on for the class, you cannot turn it off per assignment |
-| **Include Reflection by Default** | New case assignments pre-select the Reflection post-session task. You can still remove it on a single assignment |
+| **Students must have their camera on** | Students need a camera in every new case assignment. Teachers can't turn this off for one assignment |
+| **Ask students for a written reflection** | New case assignments start with a Reflection. Teachers can remove it from one assignment. If your program has chosen assessments for every course, this has no effect |
+| **Students can archive their attempts** | Students can put away a finished attempt they don't want graded, including in existing assignments. Archived attempts still count toward the attempt limit |
+| **Students can delete their session videos** | A student asks, teachers get an email, and the video is deleted 7 days later. The student can cancel in those 7 days. A deleted video can't be brought back, but the audio, transcript, and feedback stay |
+| **Remind students before an assignment is due** | Students who haven't submitted get one email before the due date. Choose 1 to 30 days before |
+| **Email students about new assignments** | Students get an email when a teacher creates and publishes an assignment. Publishing a draft you saved earlier doesn't send one |
+| **Copy all assignments when this course is copied** | A copy made in your LMS gets every published assignment at once. When off, each assignment is copied when someone first opens it in the new course |
+| **Update the copies of this course** | Adds new published assignments to the active copies and updates changed ones. You see the list of updates before you confirm. You can't undo an update |
+| **Archive this course** | Moves the course to the **Archived** list for you and your students. Nothing is locked or deleted. Due date reminders keep going out, so turn them off first |
 
-Click **Save Settings** after you change anything.
+**Update the copies of this course** appears only when the course has copies to update. Only a program admin, or the owner of the course and every copy, can use it.
+
+### Assignment settings for every course
+
+Program admins can set what new case assignments start with in every course. Go to **Program Management**, choose one program, and open **Assignment Settings**.
+
+| Setting | What it does |
+| --- | --- |
+| **Teachers give an overall score** | Teachers can give each attempt one overall score. When off, they use the rubric and written feedback only, and no score is sent to your LMS |
+| **Fill in the score from the rubric** | The score starts as the rubric total. Teachers can type a different one |
+| **Points possible** | New case assignments are scored out of this number. An assignment linked to your LMS uses the points set there |
+| **Assessments chosen in advance** | New case assignments start with the assessments you choose. A list chosen here replaces the reflection setting in every course |
+| **Assessments your program wrote** | New case assignments start with all of these turned on |
+| **Skills for transcript notes** | Students choose from these skills when they add notes to their own transcript |
+
+These settings don't change assignments you already have, with one exception. While **Teachers give an overall score** is off, an earlier assignment also loses its score when someone edits and saves it.

@@ -1,131 +1,152 @@
 ---
 title: "Notification Settings"
-description: "Configure faculty digests, insurance and agreement alerts, due-date reminders, student site-change alerts, faculty email copies, and admin recipients."
+description: "Choose which program emails go out, when, and to which faculty and admins."
 ---
 
-Open **Program Settings → Notifications** (`/program#notifications`) to configure program email automation. Choose your settings, then select **Save Settings** and wait for **Settings saved.** Changes are not saved merely by toggling a switch.
+Open **Program Settings → Notifications** (`/program#notifications`) to choose which program emails go out. The settings are grouped by who gets the email: students and signers, faculty and admins, faculty, and admins.
 
-The automation switches are off by default. Each has its own recipients and purpose; **Notification Recipients** is not a master mailing list for every email.
+Your changes aren't saved until you click **Save changes** in the bar at the bottom. Use **See changes** to review them or **Undo changes** to discard them. If you leave the page first, FieldX asks whether to save. **Learn more** beside a setting explains what it does and doesn't do.
 
 <Frame caption="Choose which reminder emails go to students, faculty and admins.">
   <video controls playsInline preload="metadata" className="w-full aspect-video rounded-xl" title="Notifications tutorial" aria-label="Notifications tutorial" poster="/docs/images/video-posters/fieldx-notifications.jpg" src="/videos/fieldx-notifications.mp4"></video>
 </Frame>
 
-## Daily Assignment Digest
+All the switches on this page are off until you turn them on.
 
-Turn on **Daily Assignment Digest** to send cohort faculty a morning summary of their students' activity from the previous day, grouped by student.
+## Emails to students and signers
 
-Configure:
+### When to email people about a new form
 
-- **Send time:** 6:00, 7:00, 8:00, 9:00, or 10:00 AM. The default selection is 8:00 AM.
-- **Completed assignments:** include completed student assignments.
-- **Completed clearance forms:** include completed clearance forms.
+Choose when people get the email about a form you assign them: **Right away**, or **3 days**, **1 week**, or **2 weeks** before it's due.
 
-Both content options are selected by default. Faculty receive a digest for their own students; faculty with no qualifying activity from the previous day are not emailed. This is a completion summary, not a reminder to sign an individual document.
+- A form with no due date, or one due sooner than your choice, is emailed right away.
+- A change here also moves emails that are still waiting to go out.
+- This setting doesn't turn the emails off or hold back the form itself.
 
-The page does not expose a timezone selector.
+<a id="form-due-date-reminders" />
 
-## Insurance Expiration Alerts
+### Remind people before a form is due
 
-Turn on **Insurance Expiration Alerts** for student insurance documents approaching expiration. The configured alert milestones are:
+When this is on, whoever acts next is emailed 7, 3, and 1 days before the due date. That can be a student, a supervisor, faculty, or anyone else who signs. Admins aren't emailed, and nobody is emailed on or after the due date.
 
-- 30 days before expiration.
-- 7 days before expiration.
-- On the expiration date.
+A student who isn't cleared yet gets no reminder. When this is off, staff can still send a reminder themselves.
 
-The setting describes alerts to students and program admins. It does not offer custom intervals or an editor for the insurance expiration date. Check the student's insurance record if the date is missing or incorrect.
+<a id="report-due-date-reminders" />
 
-This setting concerns student insurance, not the expiration badges on uploaded site agreements.
+### Remind people before an hours report is due
 
-Alerts go only to current students: active members of the program who are not alumni, including students still waiting for their first placement. Students whose placement terms have all ended are not emailed. A program admin gets one summary email per day listing every student whose insurance reached a milestone or expired, instead of one email per student.
+This works the same way for hours reports. The student is reminded first, then supervisors, then faculty. If several supervisors still need to sign, each of them is reminded.
 
-## Agreement & MOU Expiration Alerts
+Form reminders and hours report reminders are separate switches.
 
-Turn on **Agreement & MOU Expiration Alerts** to email students and program admins when a student's MOU, per-student agreement, or other dated document on their **Documents** tab is approaching its expiration date. Alerts go out:
+<a id="insurance-expiration-alerts" />
 
-- 30, 14, 7, and 1 day before expiration.
-- On the expiration date.
-- Once after the document has expired.
+### Email students before their insurance expires
 
-Each document is tracked on its own, so a student with an MOU and a separate agreement gets alerts for each. The student gets their own email per document, and a program admin gets one summary email listing every document that reached a milestone or expired. Graduates are not emailed.
+When this is on, students are emailed 30, 14, 7, and 1 days before their insurance expires, on the day, and once after it expires. Insurance with no expiration date isn't covered.
 
-When you upload an agreement on a student's **Documents** tab, choose its type (**Per Student**, **MOU**, or **Other**) and enter the expiration date. If you leave the date empty, FieldX tries to read it from the document. You can edit a document's type and expiration date later. Changing the date restarts the alerts for the new date.
+One admin gets a summary: the admin who has been in your program longest. You can't choose another one. The summary leaves out students whose last term is over, except for insurance that has already expired. It lists expired insurance at most once a week.
 
-This setting concerns documents on a student's record, not agreements uploaded on a site's **Documents** tab.
+This setting covers student insurance, not the expiration badges on site agreements.
 
-## Supervisor Document Alerts
+<a id="agreement-mou-expiration-alerts" />
 
-Turn on **Supervisor Document Alerts** to notify your notification recipients, in the app and by email, when a site supervisor uploads or replaces a required document on their profile, such as clearance paperwork. Use it to know when there is something to review and approve. This setting is off by default.
+### Email students before an agreement expires
 
-Uploads that an admin makes on a supervisor's behalf don't trigger an alert. When the alert is on, use **Send this alert to** to choose the admins who receive this alert only. Leave them all unchecked to use **Notification Recipients** below. If you haven't chosen recipients there either, all active program admins receive them.
+When this is on, students are emailed 30, 14, 7, and 1 days before an agreement expires, on the day, and once after it expires. It covers files saved for one student, such as an MOU, if they have an expiration date. It doesn't cover agreements for a whole site.
 
-## Form Due-Date Reminders
+The same admin who gets the insurance summary gets a summary of these. It leaves out students whose last term is over.
 
-Turn on **Form Due-Date Reminders** to schedule reminder emails 7, 3, and 1 day before a form's deadline.
+When you upload an agreement on a student's **Documents** tab, choose its type (**Per Student**, **MOU**, or **Other**) and enter the expiration date. If you leave the date empty, FieldX tries to read it from the document. You can edit the type and date later. Changing the date restarts the alerts for the new date.
 
-The reminder targets the person currently blocking the form's progress: for example, the student who must complete the first step or the signer whose turn has arrived. Program coordinators are not included simply because they administer the program.
+## Emails to faculty and admins
 
-A form needs a due date for these deadline-based reminders. As participants complete their steps, the person who needs to act can change.
+### Send staff one morning list instead of separate emails
 
-## Report Due-Date Reminders
+When this is on, each faculty member and admin gets one email each weekday morning with what is new for them, instead of a separate email for each item. The list includes:
 
-Turn on **Report Due-Date Reminders** for the equivalent report workflow: reminder emails 7, 3, and 1 day before the report's deadline, directed to the person currently blocking it.
+- Applications to review
+- Forms waiting for them
+- New site requests
+- Site changes your students made
 
-Form reminders and report reminders are separate switches. Enabling one does not enable the other. The program's notification recipient selection does not replace the report's signing order.
+Anything already finished is left out, and no email goes out when nothing is new. Items from earlier lists that are still waiting show as a count.
 
-## Site & Supervisor Change Alerts
+Under **Time the list is sent**, choose a time from 6:00 to 10:00 AM in your program's time zone. The starting choice is 8:00 AM.
 
-Turn on **Site & Supervisor Change Alerts** to email the selected admin notification recipients immediately when a student:
+Some emails still go out right away:
 
-- Adds a placement site.
-- Removes a placement site.
-- Adds their own supervisor.
+- Forms due on or before the day of the next list
+- Comments, due date reminders, and reminders that staff send
+- All emails to students and supervisors
 
-These are student self-service alerts. Admin-driven changes do not trigger this setting. The setting does not list supervisor removal as a trigger.
+If you turn the list off, items already waiting still go out in the next list.
 
-Use **Notification Recipients** below to decide which active program admins should receive these alerts.
+## Emails to faculty
 
-## Copy Faculty Supervisors
+<a id="daily-assignment-digest" />
 
-Turn on **Copy Faculty Supervisors** to send the student's assigned faculty supervisor a separate copy of supported emails sent to the student or their site supervisor.
+### Send faculty a morning summary of finished work
 
-Copies are separate emails with their own delivery tracking and email-log entry. The original recipient can see who was copied. Copies of report signature emails leave out the recipient's signing link and other students' reports.
+When this is on, faculty get one email about the work their students finished the day before. Each student counts for the faculty member who signs for them. Faculty whose students finished nothing aren't emailed.
 
-### Which emails to copy
+- **Time it is sent:** 6:00 to 10:00 AM Eastern. In summer it arrives 1 hour later.
+- **Work it includes:** **Forms assigned to a cohort**, and **Hours reports and other forms**, which covers signed hours reports and forms assigned to one student. If you clear both, no summary is sent.
 
-| Option | What it covers | Initial selection when enabled |
+<a id="copy-faculty-supervisors" />
+
+### Copy faculty on some emails about their students
+
+When this is on, the faculty member who signs for a student gets a separate copy of the emails you choose under **Emails to copy**:
+
+| Option | What it covers | When you first turn it on |
 | --- | --- | --- |
-| **Signature & completion requests** | Supported report-signature and form-completion request/reminder emails | Selected |
-| **Rejections & send-backs** | Report rejection and form send-back emails | Selected |
-| **Comment notifications** | Supported comments on a student's report or form | Not selected |
+| **Requests to sign or finish** | An hours report to sign, or a form to finish | Selected |
+| **Rejected or sent back work** | A rejected hours report, or a form sent back | Selected |
+| **Comments on reports and forms** | Comments on a student's report or form | Not selected |
 
-This does not copy every email the platform sends. Assignment announcements and unrelated platform messages are outside these options.
+If you clear all three, no copies are sent. Emails about new forms, due dates, and expiration dates are never copied.
 
-If you clear all three options, no copies are sent even while the main switch remains on.
+- If no faculty member is chosen for the student, the copy goes to the cohort's signing faculty, then to its owner.
+- No copy goes out when a student has different faculty in two cohorts and FieldX can't tell which applies.
+- An hours report that faculty don't sign isn't copied when FieldX asks for signatures.
+- The email shows who was copied. Copies of report signature emails leave out the recipient's signing link and other students' reports.
+- To leave someone out, add them under **Faculty who are not copied**. Faculty can also stop their own copies with a link in the email.
 
-### Exclude a faculty member
+A copy doesn't change who must complete or sign the work.
 
-Under **Faculty who should not receive copies**, search for and select a faculty member to exclude. Remove their chip to allow copies again, then select **Save Settings**.
+## Emails to admins
 
-An exclusion applies to these copies. It is not a switch for their daily digest or emails they receive because they are a required signer.
+<a id="notification-recipients" />
 
-### When a copy is sent
+### Admins who get these emails
 
-A supported email must concern one identifiable student, and FieldX must resolve that student's assigned faculty supervisor in the relevant cohort context. The selected email category must be enabled and the faculty member must not be excluded. A faculty member already receiving the original message is not sent a duplicate copy.
+Choose **Every admin**, which includes admins you add later, or **Only the admins I choose**. These admins get emails about sites, supervisors, files, and comments.
 
-If no faculty recipient can be resolved, no copy is sent. FieldX does not fall back to copying all program admins. This setting adds visibility; it does not change who must complete or sign the work.
+- **Comments on hours reports and most forms go only to admins you choose by name.** With **Every admin**, admins aren't emailed about these comments, though they can still see them. The exception is a student comment when no faculty member can be found to notify: then every active program admin is notified.
+- They're always emailed when a new site answers its form, and when a student comments on their application.
+- They're emailed about new site requests only while **New sites need approval before supervisors are chosen** is on.
+- An admin who leaves your program stops getting these emails.
 
-## Notification Recipients
+This setting doesn't choose who gets the insurance and agreement summaries, or who is emailed about applications. To choose who is emailed about applications, select the **Settings** link at the bottom of the page.
 
-Use **Search and choose admins** to select the admins who receive general admin notifications for student comments and activity, including the site-change alerts above.
+<a id="site-supervisor-change-alerts" />
 
-- By default, all active program admins are included.
-- A specific selection limits these notifications to those selected users who are still active program admins.
-- An empty selection means **all active program admins**, not “send to nobody.”
+### Email admins when students change a site or supervisor
 
-Comment notifications work differently. When someone comments on a student's form or report, only the admins you select here are notified. If you select no one, admins aren't notified about comments, though they can still see them. The exception is a student comment when no faculty member can be found to notify: then every active program admin is notified so the comment isn't missed.
+When this is on, admins get an email and a message on screen when a student removes a site, invites a supervisor by email, or chooses the first supervisor to sign a form. With the staff morning list on, the email part goes in the list.
 
-To stop an optional automation, turn off that automation's switch and save. Clearing the recipient list is not a way to disable emails.
+- **Add to My Sites**, or picking a supervisor already listed at a site, doesn't send an email.
+- **Apply to Site** sends an email only while **Approve new sites automatically** is on.
+- Sites that staff add or remove aren't covered. Staff who add a supervisor for a student while choosing who signs a form do send this email.
+
+<a id="supervisor-document-alerts" />
+
+### Email admins when a supervisor uploads a file
+
+When this is on, admins get an email and a message on screen when a supervisor adds a file you asked for to their profile, such as clearance paperwork. Files an admin uploads for a supervisor aren't covered.
+
+Under **Admins who get this email**, keep **The same admins** or choose others for this email only.
 
 ## Related notification controls
 
@@ -133,10 +154,10 @@ Some email controls live outside this page:
 
 | Control | Where it applies |
 | --- | --- |
-| Application approval notification recipients | A separate program setting; it does not use this page's general recipient selection |
+| Who is emailed about applications | A separate setting on the **Settings** tab |
 | Personal comment-email preference | A user's own opt-out from comment emails |
 | Site **Follow / Unfollow** | Site-note emails, managed in the site's Notes tab when enabled |
-| Required signing roles | The report or form workflow; choosing admin recipients does not change these roles |
+| Required signing roles | The report or form workflow; choosing admins here does not change these roles |
 
 See [Site Details & Documents](/fieldx/site-details-and-documents) for site following and [Creating & Assigning Tasks](/fieldx/step-4-create-assign-tasks) for task setup.
 
@@ -144,11 +165,12 @@ See [Site Details & Documents](/fieldx/site-details-and-documents) for site foll
 
 | What you notice | What to check |
 | --- | --- |
-| Changes did not persist | Select **Save Settings**, wait for success, and reopen the page to confirm. |
-| A faculty digest did not arrive | Confirm the digest is enabled, at least one content option is selected, and the faculty's students had qualifying activity the previous day. |
-| A deadline reminder did not arrive | Confirm the correct form/report switch is on, the item has a due date, and that person is currently responsible for the next step. |
-| No alert followed a site edit | This automation covers student self-service additions/removals and supervisor additions; admin edits do not trigger it. |
-| A faculty member received no copy | Check their assignment, the email category, exclusions, and whether the message concerns one identifiable student. |
-| Admins still receive notifications after the list was cleared | Empty means all active admins. Select a specific subset or disable the relevant automation. |
-| A site agreement is expiring but no insurance alert arrived | Insurance Expiration Alerts concerns student insurance. Site-document expiration badges are a different feature. |
-| A student's MOU is expiring but no alert arrived | Confirm **Agreement & MOU Expiration Alerts** is on and saved, the document is on the student's **Documents** tab, and it has an expiration date. |
+| Changes did not persist | Click **Save changes**, then reopen the page to confirm. |
+| Staff stopped getting separate emails | Check whether **Send staff one morning list instead of separate emails** is on. |
+| A faculty morning summary did not arrive | Confirm the setting is on, at least one kind of work is selected, and the faculty member's students finished something the day before. |
+| A deadline reminder did not arrive | Confirm the form or hours report switch is on, the item has a due date, the student is cleared, and that person is next to act. |
+| No email followed a site change | Only some student changes send one. See [Email admins when students change a site or supervisor](#site-supervisor-change-alerts). |
+| A faculty member received no copy | Check who signs for the student, the kinds of email selected, and **Faculty who are not copied**. |
+| Admins are not emailed about comments | Choose admins by name under **Admins who get these emails**. |
+| A site agreement is expiring but no alert arrived | These emails cover a student's own insurance and agreements, not site agreements. |
+| A student's MOU is expiring but no alert arrived | Confirm **Email students before an agreement expires** is on and saved, the document is on the student's **Documents** tab, and it has an expiration date. |
