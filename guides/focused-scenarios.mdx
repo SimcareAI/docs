@@ -27,7 +27,7 @@ The Focused scenarios page is organized into three tabs.
     Browse scenarios published to your organization. Use the search bar, filter drawer, or the **Browse by skill area** and **Search by complexity** sections to narrow the list.
   </Tab>
   <Tab title="Create scenario">
-    A three-step builder for authoring a new focused scenario from any client in your library. After saving, you can try it yourself or turn it into a class assignment.
+    A four-step builder for authoring a new focused scenario from a client in your library. After you create it, you can try it yourself or turn it into a class assignment.
   </Tab>
   <Tab title="My scenarios">
     Every scenario you have authored, with quick access to try, edit, or assign.
@@ -64,39 +64,65 @@ Difficulty labels map to client stance:
 
 ## Create a scenario
 
+Open **Create Scenario** and work through four steps.
+
 <Steps>
-  <Step title="Step 1 — Details">
-    Pick the **parent client**, then set:
-
-    - **Title** — shown wherever the scenario is listed.
-    - **Opening message** — the first line the client says when the scenario starts.
-    - **Session type** — Intake & Assessment, Intervention / Working Session, Crisis / High-Acuity, or Termination.
-    - **Client stance** — controls difficulty (Cooperative, Hesitant, Unresponsive, or Resistant).
-
-    The parent client supplies the voice, persona, and patient details, so the scenario inherits everything you have already configured on that client.
+  <Step title="Select client">
+    Choose the client learners will talk to. The client supplies the voice, persona, and patient details.
   </Step>
-  <Step title="Step 2 — Audio and description">
-    Select **Generate scenario** to:
-
-    - Synthesize audio for the opening message using the parent client's configured voice (ElevenLabs or Cartesia).
-    - Save a new row in your scenario library so you can come back to it later.
-
-    If the parent client has no voice configured, set up voice settings on that client first.
-
-    You can edit the auto-generated description before continuing.
+  <Step title="Opening message">
+    Write the first line the client says when the scenario starts. SimCare makes the audio in the client's own voice. If the client has no voice configured, set up voice settings on that client first.
   </Step>
-  <Step title="Step 3 — Review">
-    From the review screen you can:
+  <Step title="Scenario details">
+    Enter a **Scenario Title** and, if you like, a **Scenario Description** of the situation. Students can read the description.
 
-    - **Create another** — reset the form and build a second scenario.
-    - **Try scenario** — launch the scenario yourself.
-    - **Create assignment** — *teachers and admins only*: pick a class and open the assignment form pre-filled with the scenario's title, description, and time limit.
+    In a scenario with one client, the client uses the description during the session too. You can also fill in **What the client knows**, such as test results, recent events, or something the client hasn't been told yet. Students don't see this text on screen, but the client can draw on it in conversation. Group cases don't have this field.
+  </Step>
+  <Step title="Review">
+    Check the client, title, description, and opening statement, then click **Create Scenario**. SimCare takes you to **My Scenarios**, where you can try, edit, share, or assign it.
   </Step>
 </Steps>
 
+## Edit a scenario
+
+Open **My Scenarios** and click **Edit** on the scenario. Everything is on one page, and nothing changes until you click **Save**.
+
+### Ask for a change
+
+Under **What do you want to change?**, describe the change in your own words, such as "Make the client more guarded, but let them soften if the student listens." You can also click **Attach test results or notes** to add a PDF, Word (.docx), or text file.
+
+SimCare rewrites the fields that need to change and marks each one. Click **Undo** on a marked field to put back the earlier text, or keep typing in it. SimCare may ask you a question before it goes further.
+
+### Edit the fields yourself
+
+| Field | What it's for | Students see or hear it |
+| --- | --- | --- |
+| **Title** | The name in the scenario list | Yes |
+| **What students read first** | The situation they're walking into | Yes |
+| **What the client says first** | The opening line, spoken when the session starts. SimCare makes new audio when you change it. | Yes |
+| **What [client] knows** | Private facts, such as test results or recent events | No |
+| **How [client] reacts** | Mood, what helps the client open up, and what makes it worse | No |
+| **Who [client] is** | The client's background | No |
+
+For group cases, you can't change the last three fields.
+
+### Changing who the client is
+
+What happens when you edit the client's background depends on who made the client:
+
+- **You made the client.** The change applies everywhere: every scenario and course that uses the client. Before saving, SimCare shows how many scenarios and assignments that is. Click **Save everywhere** to confirm.
+- **Someone else made the client, and your scenario is private.** You get your own copy of the client, and only this scenario uses it. The original client doesn't change.
+- **Someone else made the client, and you've shared the scenario.** You can't change the background. Make your own scenario with that client instead.
+
+You can't switch a scenario to a different client. Create a new scenario for that.
+
+### When changes apply
+
+Changes apply to sessions started after you save, including sessions started from assignments that use the scenario. Sessions already started keep the version they began with. The title, description, and settings already copied onto an assignment don't change, so update those on the assignment itself.
+
 ## Assign a scenario to a class
 
-Teachers and admins can turn any focused scenario into a class assignment, either from the Step 3 review screen or from the My scenarios tab.
+Teachers and admins can turn a scenario they created into a class assignment. On **My Scenarios**, click **Create assignment**.
 
 The assignment flow:
 

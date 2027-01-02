@@ -18,10 +18,10 @@ You can also filter the Overview student table by **Application Status** (under 
 
 ## Letting instructors approve or review applications
 
-By default, only admins and clearance coordinators decide applications. To involve other instructors, open **Program Settings → Settings** and use these two settings:
+By default, only admins and clearance coordinators decide applications. To involve other instructors, open **Program Settings → Settings → Reviewing applications** and use these two settings:
 
-- **Additional Application Approvers** — chosen instructors can approve, deny, reopen, and revert clearance applications without being admins. Reviewing site requests, changing program settings, and force submit stay with admins.
-- **Application Reviewers (view only)** — chosen instructors can open every application and its documents, but can't approve or deny. This suits staff who check applications before someone else gives final approval.
+- **Faculty who can approve applications** — chosen instructors can approve, deny, reopen, and revert clearance applications without being admins. Reviewing site requests, changing program settings, and force submit stay with admins.
+- **Faculty who can only view applications** — chosen instructors can open every application and its documents, but can't approve or deny. This suits staff who check applications before someone else gives final approval.
 
 Both groups see a **Review applications** button on their **Cohorts** tab that lists every application in the program. Approvers and reviewers can also be chosen as recipients of application approval emails.
 
@@ -52,7 +52,7 @@ If the application has already been approved, a **Revert to Rejected** action be
 
 ### Two-part approval
 
-Use two-part approval when one clearance form, such as an MOU, takes longer than the rest. In the clearance step editor, set that form step's **When is this form sent?** option to **Approved after the first approval (part 2)**. Every other step is part 1.
+Use two-part approval when some clearance steps, such as an MOU or site selection, take longer than the rest. In the clearance step editor, add the **Approval checkpoint** from the **Add Step** menu and drag it above the steps you want approved later. Every step below it is part 2, whatever its type. You can still set a form step's **When is this form sent?** option to **Approved after the first approval (part 2)**. See [Customization settings](/fieldx/step-0-2-customization-settings#customizing-the-process).
 
 The student submits part 1 first, then completes and sends part 2. When a student has part 2 steps:
 
@@ -85,7 +85,7 @@ Extensions never affect students already placed in the term — they only unlock
 
 ## Managing submission windows in bulk
 
-To adjust several terms' open and close dates without editing each term individually, open **Program Settings → Clearance Tasks** (the **Clearance & Placement** page) and click **Manage Submission Windows** in the header. Every active term appears with editable date fields and a **Save** button per row. Both buttons only appear when **Restrict Applications by Submission Window** is enabled under **Program Settings → Settings**.
+To adjust several terms' open and close dates without editing each term individually, open **Program Settings → Clearance Tasks** (the **Clearance & Placement** page) and click **Manage Submission Windows** in the header. Every active term appears with editable date fields and a **Save** button per row. Both buttons only appear when **Use application open and close dates** is on under **Program Settings → Settings → Student applications**.
 
 ## Per-level and per-track submission windows
 
@@ -105,7 +105,7 @@ The editor resolves in a fixed precedence: a track-and-level override wins over 
 Switching back to **Same for all levels** and saving the term does not clear existing level-window overrides — reopen **Manage Level Windows** and clear the rows you no longer want.
 
 <Note>
-  Per-level and per-track windows only take effect when **Restrict Applications by Submission Window** is enabled under **Program Settings → Settings**. Until then, every level in every term is open regardless of the dates you set.
+  Per-level and per-track windows only take effect when **Use application open and close dates** is on under **Program Settings → Settings → Student applications**. Until then, every level in every term is open regardless of the dates you set.
 </Note>
 
 In the **Terms and Tracks** list, a term where at least one level is closed but others are still open displays a **Some Levels Closed** badge so you can spot the mismatch at a glance.

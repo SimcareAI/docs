@@ -18,15 +18,17 @@ All paperwork in FieldX — forms, evaluations, hour-log reports, agreements —
 The tab has two primary actions in the top right:
 
 - **New Group** — create a folder to bundle related forms together (e.g., "Mid-term evaluations")
-- **Create Assignment** — open the assignment builder
+- **Create Template** — build a new form or report template
 
 Filter the table by **Type** (`All Types | Group | Form | Report`), creator, and cohort. With groups in use the table columns are `Name | Type | Created By | Assigned to Cohort | Actions`; without groups it's `Name | Type | Created By | Contents / Cohorts | Actions`.
 
 ![Main Dashboard Interface](/images/create_assign_2.png)
 
-## Creating an assignment
+## Creating a template
 
-Click **Create Assignment** to open the assignment builder. It has three tabs:
+<a id="creating-an-assignment" />
+
+Click **Create Template** to open the builder. It has three tabs:
 
 ### Form
 
@@ -67,7 +69,7 @@ Click the actions menu (⋯) on any row and choose **Assign**.
 The **Assign** modal has two tabs:
 
 - **Create** — make a new assignment from this template
-- **Current** — view existing assignments using this template
+- **Already assigned** — view existing assignments using this template
 
 In the Create tab, pick the assignment target:
 
@@ -76,7 +78,21 @@ In the Create tab, pick the assignment target:
 
 ![Assignment Pop-up](/images/create_assign_5.png)
 
+When you assign a report to cohorts, click **Preview timesheet** to open a blank copy of the timesheet they use. If the cohorts you picked use different timesheets, you see one link for each, with the cohort names. The preview is read-only, and it isn't available when you assign to individuals.
+
 Then set a due date and (optionally) make it recurring. See [Setting up recurring tasks](/fieldx/setting-up-recurring-tasks) for the full schedule options.
+
+### Setting the day a form opens
+
+When you assign a multi-person form to cohorts once, you can also set **Opens on**. The form stays out of everyone's tasks until midnight Eastern on that day. Leave it empty to open the form now.
+
+- The open date must be on or before the due date.
+- SimCare doesn't send an email when the form opens.
+- Students who join the cohort later get the same open date.
+
+The **Already assigned** tab shows the open date, and **Not open yet** until that day. To change the date, edit the assignment. Once someone has started the form, you can't move the date to a later day.
+
+### Conflicts and additional copies
 
 If a student has a conflicting assignment (e.g., same form already assigned), the modal surfaces a conflict dialog so you can resolve it.
 
@@ -107,12 +123,17 @@ Choose the options you need before clicking **Create Schedule**.
 
 When a student, faculty member, or site supervisor has a saved or submitted form response, their task row includes a top-right **Download PDF** button. Use that button to open a printable PDF copy of the form. For users who ask how to print a form, the recommended path is **Download PDF**, then print the PDF from the browser or PDF viewer.
 
+## Getting a blank copy
+
+- **Blank form:** in **Templates**, click **View** on the form's row, stay on **Preview**, and click **Download PDF**.
+- **Blank hour log:** open **Program Settings → Hour Templates** and click **Preview** on the template. This preview is read-only and can't be downloaded.
+
 ## Form creation options
 
 Forms can be built two ways:
 
 <Frame caption="The Form tab offers Build New and Upload.">
-  ![Create Assignment dialog with red arrows pointing to Form and Build New](/images/fieldx/audit/admin-create-assignment.png)
+  ![Create Template dialog with red arrows pointing to Form and Build New](/images/fieldx/audit/admin-create-assignment.png)
 </Frame>
 
 - **Build New** — drag-and-drop in the form builder
@@ -132,7 +153,7 @@ Each row in the table has actions for:
 
 ## Editing an existing assignment
 
-To change just the due date of an already-emitted assignment (or to adjust who's on a multi-signer form), open the assignment row inline and click **Edit**. The dedicated edit page lets you change the due date and, for multi-person assignments tied to a cohort, exclude specific student/supervisor pairs.
+To change just the due date of an already-emitted assignment (or to adjust who's on a multi-signer form), open the assignment row inline and click **Edit**. The dedicated edit page lets you change the due date, the **Opens on** date of a one-time multi-person cohort form, and, for multi-person assignments tied to a cohort, exclude specific student/supervisor pairs.
 
 ## Editing a form template after it's been assigned
 

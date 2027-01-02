@@ -21,8 +21,8 @@ Before you start adding students, take a few minutes to configure FieldX for you
 | **Hour Templates** | Hour-report templates and activity categories |
 | **Clearance Tasks** | The pre-application steps each student must complete before logging hours |
 | **Members** | Students, faculty, and admin roster — with bulk actions, term and track assignment |
-| **Notifications** | Faculty daily digest, insurance expiration alerts, form due-date reminders |
-| **Settings** | Program-wide behavior toggles |
+| **Notifications** | Which program emails go out, when, and to which faculty and admins |
+| **Settings** | Program-wide behavior, in eight groups with search |
 | **Activity Log** | A searchable log of every form, report, timesheet, and page visit in your program |
 
 _A **DocuSeal Templates** tab is also available to a small group of allow-listed accounts for building reusable signature templates._
@@ -53,7 +53,7 @@ Click **\+ Add Term** to create one. You can have multiple terms running side-by
 
 #### Submission windows (optional)
 
-If your program has **Restrict Applications by Submission Window** turned on under **Settings**, each term also has its own **Submission Window** — an **Applications Open From** date and an **Applications Close On** date that gate when new pre-applications can select that term. Leave either date blank for no restriction on that side.
+If your program has **Use application open and close dates** turned on under **Settings**, each term also has its own **Submission Window** — an **Applications Open From** date and an **Applications Close On** date that gate when new pre-applications can select that term. Leave either date blank for no restriction on that side.
 
 A closed term is still visible to students during clearance, but they cannot select it for a new application — you'll see an **Applications Closed** chip next to the term status in the table. The submission window is independent of the term's own start and end dates and never affects students already placed in a term.
 
@@ -117,7 +117,7 @@ The clearance process determines what students must complete before they can log
 1. **Choose Track** — pick their student track
 2. **Review Agreements** — read and sign program agreements
 3. **Select Sites** — pick an established site or request a new one
-4. **Add Supervisors** — provide a supervisor's name, email, and credentials (triggers the supervisor invite email)
+4. **Add Supervisors** — provide a supervisor's name, email, and, unless your program turns those questions off, experience and credentials (triggers the supervisor invite email)
 5. **Upload Insurance** — upload a liability insurance form
 6. **Final Review** — submit for Program Admin approval
 
@@ -129,7 +129,11 @@ Click **Configure Application Process** to add, remove, or reorder steps. Availa
 
 A text step can ask for **A date** instead of free text. Students pick the date from a calendar, and you can limit it to today or earlier, or today or later.
 
-If your process has two-part clearance, the editor lists the part 1 steps, then a locked **Checkpoint** row, then the part 2 steps, numbered the way students see them.
+A form step whose only signer is a site supervisor normally goes to the supervisors the student picks during clearance. To make sure every supervisor signs it, turn on **Also send to supervisors added later** in the step's settings. Each supervisor linked to an approved student who doesn't have a copy yet gets the form by email, including supervisors added after the student was approved. When you turn it on, current supervisors of approved students who have no copy get one too. The option appears only for forms a supervisor signs alone, and it's off by default.
+
+To set up two-part clearance, choose **Approval checkpoint** from the **Add Step** menu and drag it to where the first approval should happen. A reviewer approves the steps above it first. Every step below it is part 2. Any step type can go in part 2, including **Agreements**, **Sites**, **Supervisors** and **Liability**. **Supervisors** must stay in the same part as **Sites**, and **Site Approval** follows **Sites**. The editor lists the part 1 steps, the **Approval checkpoint** row, then the part 2 steps, numbered the way students see them. Remove the **Approval checkpoint** to make every part 2 step a part 1 step again.
+
+The step type for a page students read and acknowledge is now called **Read and acknowledge** in the **Add Step** menu. New steps of this type start with the title **Before You Continue**.
 
 #### How changes affect existing applications
 
@@ -170,9 +174,9 @@ The Members tab is the canonical roster for your program. See [Adding & Managing
   <video controls playsInline preload="metadata" className="w-full aspect-video rounded-xl" title="Notifications tutorial" aria-label="Notifications tutorial" poster="/docs/images/video-posters/fieldx-notifications.jpg" src="/videos/fieldx-notifications.mp4"></video>
 </Frame>
 
-Configure **Daily Assignment Digest**, **Insurance Expiration Alerts**, **Form Due-Date Reminders**, **Report Due-Date Reminders**, **Site & Supervisor Change Alerts**, and **Copy Faculty Supervisors**. Select the admins who receive general notifications under **Notification Recipients**, then click **Save Settings**.
+Choose which emails go to students and signers, faculty, and admins. This covers due date reminders, insurance and agreement expiration emails, the staff morning list, the faculty morning summary, and copies to faculty. Choose the admins under **Admins who get these emails**, then click **Save changes**.
 
-Form and report deadline reminders are configured for 7, 3, and 1 day before the due date and target the person currently blocking progress. See [Notification Settings](/fieldx/notification-settings) for every option, default, recipient rule, and troubleshooting step.
+See [Notification Settings](/fieldx/notification-settings) for every option, recipient rule, and troubleshooting step.
 
 ## Settings
 
@@ -180,32 +184,124 @@ Form and report deadline reminders are configured for 7, 3, and 1 day before the
   <video controls playsInline preload="metadata" className="w-full aspect-video rounded-xl" title="Program settings tutorial" aria-label="Program settings tutorial" poster="/docs/images/video-posters/fieldx-program-settings.jpg" src="/videos/fieldx-program-settings.mp4"></video>
 </Frame>
 
-Program-wide behavior toggles:
+The **Settings** tab opens on a list of eight groups. Select a group to see its settings.
 
-- **Auto-Approve Site Requests** — when on, students who request an established program site are approved immediately without Program Admin review.
-- **Restrict Applications by Submission Window** — when on, each academic term can have its own **Applications Open From** and **Applications Close On** dates (set on the term under **Terms and Tracks**). A closed term is still shown to students but cannot be selected for a new application, and you can grant a specific student an extension past a closed date. When off (default), every term is always open for new applications regardless of any dates set on it — the per-term dates are inert until you turn this on.
-- **Require approval for student-added supervisors** — when on, a supervisor a student adds in **Clearance Tasks** is held as **Pending** until a Program Admin approves them. The supervisor is still invited and can complete their profile. Supervisors you add yourself aren't affected. Off by default.
-- **Clear students once** — when on, a student with an approved clearance can't pick or submit a different term or track. Updates to the same term and track, and adding sites or supervisors, still work. Off by default.
+| Group | What it covers |
+| --- | --- |
+| **Student applications** | When students can apply, what they can change later, and what they see |
+| **Reviewing applications** | Which staff see, approve, and get emailed about applications |
+| **Completing clearance again** | When a cleared student must complete clearance again, and when they can't |
+| **Sites** | How students request and choose sites, and which ones need approval |
+| **Supervisors** | How supervisors are added, and what they must fill in |
+| **Hours and reports** | How hours are logged and counted, and what reports show |
+| **Documents and forms** | Files for students, staff-only records, and rules for signed forms |
+| **Program setup and simulations** | Notes about your program, staff roles, optional features, and simulated cases |
 
-- **Hide pace status (On Track / Off Pace)** (under **Hours & Reports**) — when on, the **Overview** no longer shows whether students are on track or off pace. The **Status** column shows only application status, and the **Students Off Pace** card and **Pace** filter are hidden. Use it when your placements don't follow SimCare's term-based pacing. Off by default.
-- **Students Can Change One Step of a Submitted Application** (under **Student Applications**) — when on, a student who clicks **Edit** on a submitted application picks the one step they want to change, such as sites, supervisors, documents, or a text, upload or form step, and sees only that step. Saving sends the change to your program without submitting again, unless something else needs their attention first. Students can still choose to edit the whole application. Off by default.
-- **Changing Sites After Submitting Requires a New Application** (under **Student Applications**) — when on, a student can't change the site on an application they've already submitted. To change it, they start a new application, and the submitted one stays as it is. A student who submitted without a site can still add their first one. Off by default.
-- **Notice at the bottom of clearance pages** (under **Clearance & Re-Clearance**) — optional plain text shown in a box at the bottom of every clearance page a student sees, such as a deadline reminder. Use **Show the clearance notice only for these levels** to limit it to certain levels. Leave the text blank to show no box.
-- **Start button text** (under **Applications**) — renames the **Start New Application** button students use to begin their next clearance, and the heading of the dialog it opens. Leave it blank to keep **Start New Application**.
-- **Student document folders** (under **Document Center**) — add named folders to every current and future student profile, such as one for site supervisor correspondence. Folders appear on the student's **Documents** tab for program staff only, and files stay with the student across all terms. Each file can be up to 4 MB. You can add folders, but you can't rename or remove one after saving.
-- **School counseling supervisor details** (under **Sites**) — when on, a school counseling student who invites a new supervisor during clearance also provides the supervisor's phone number, degree, degree discipline, and whether they work at the school. The experience question asks for a minimum of 2 years of pertinent professional experience as a School Counselor.
+### Finding and changing a setting
+
+- **Search settings** looks in every group. The older name of a setting still finds it.
+- **Learn more** explains what a setting does when it's on and off, and what it doesn't do.
+- The **?** icon at the top of the tab opens a short narrated video about changing settings. Several other Program Settings pages have a **?** beside their heading.
+- **Edit** opens settings that need more room, such as a list of forms.
+- **Student applications** and **Hours and reports** can hide settings that programs rarely change. Select the **Show … more settings** button to see them, or use search.
+- **Check this** marks a setting that another setting affects, with a link to that setting.
+
+Your changes aren't saved until you click **Save changes** in the bar at the bottom. Use **See changes** to review them or **Undo changes** to discard them. If you leave the page first, FieldX asks whether to save. A few editors save on their own and say so.
+
+### Student applications
+
+- **Use application open and close dates** — when on, each academic term can have its own **Applications Open From** and **Applications Close On** dates (set on the term under **Terms and Tracks**). A closed term is still shown to students but can't be selected for a new application, and you can grant a specific student an extension past a closed date. When off (default), FieldX ignores the dates and every term is open for new applications.
+- **Students can edit one step without reopening the rest** — when on, a student who clicks **Edit** on a submitted application picks the one step they want to change, such as sites, supervisors, documents, or a text, upload or form step, and sees only that step. Saving sends the change to your program without submitting again, unless something else needs their attention first. Students can still choose to edit the whole application. Off by default.
+- **Require a new application to change sites** — when on, a student can't change the site on an application they've already submitted. To change it, they start a new application. A student who submitted without a site can still add their first one. Off by default.
+- **Notice at the bottom of application steps** — optional plain text shown in a box at the bottom of every clearance step, such as a deadline reminder. Use **Levels whose students see the notice** to limit it to certain levels. Leave the text blank to show no box.
+- **Text on the Start New Application button** — renames the button students use to begin their next clearance, and the heading of the dialog it opens. Leave it blank to keep **Start New Application**.
+
+### Reviewing applications
+
+- **Faculty who can approve applications** and **Faculty who can only view applications** — see [Letting instructors approve or review applications](/fieldx/step-3-1-approving-students#letting-instructors-approve-or-review-applications).
+
+### Completing clearance again
+
+- **Students can be cleared only once** — when on, a student with an approved clearance can't apply for a different term, level, or track. Updates to the same term, level, and track still work. Don't combine it with the settings under [Re-clearance requirements](#re-clearance-requirements): students would be asked to apply again, then refused. Off by default.
+
+For the settings that ask students to redo clearance, see [Re-clearance requirements](#re-clearance-requirements).
+
+### Sites
+
+- **Approve new sites automatically** — when on, a new site is approved as soon as a student requests it, with no staff review. It doesn't cover sites you already use. New sites still wait for approval if **New sites need approval before supervisors are chosen** is on, or if a form is sent to new sites for the student's track.
+- **Students need approval to add sites you already use** — when on, a student who adds one of your sites from **My Sites** waits for an admin to approve it. Sites chosen in an application are added when you approve the application.
+- **Send a form to new sites** — emails a form you choose to a person at any site a student requests that isn't approved yet. See [Sending a form to new sites](#sending-a-form-to-new-sites).
+- **Show the school district to school counseling students** — when on, school counseling students see each school's district while choosing a site, and can enter the district when they propose a new one. Students on other tracks don't see it. The district is the site's **Group**, so fill it in by [grouping sites](/fieldx/step-2-managing-established-sites#grouping-sites). Off by default.
+
+### Supervisors
+
+- **Hold new supervisors until the application is approved** — when on, a supervisor a student invites in their application is held as **Pending** and isn't linked to the student until the application is approved. The supervisor is still invited, and can complete their profile and sign forms in the application. Supervisors you add yourself aren't affected. Off by default.
+- **Ask about a new supervisor's qualifications** — when on, a student who invites a new supervisor during clearance must say whether the supervisor has more than 2 years of experience and give their license or credentials. When off, the student enters only the supervisor's name, email, and an optional note. On by default.
+- **Ask more about school counseling supervisors** — when on, a school counseling student who invites a new supervisor during clearance also provides the supervisor's phone number, degree, degree discipline, and whether they work at the school. The experience question asks for a minimum of 2 years of pertinent professional experience as a School Counselor. It has no effect while **Ask about a new supervisor's qualifications** is off.
+
+### Hours and reports
+
+- **Hide On Track and Off Pace on the Overview** — when on, the **Overview** no longer shows whether students are on track or off pace. The **Status** column shows only application status, and the **Students Off Pace** card and **Pace** filter are hidden. Use it when your placements don't follow SimCare's term-based pacing. Off by default.
+- **Who can approve hours for a supervisor** — choose who can approve a student's hours when the site supervisor can't sign. By default, any program admin can. See [Approving hours for a supervisor](#approving-hours-for-a-supervisor).
+- For the supervision settings in this group, see [Custom hour templates](/fieldx/custom-hour-templates).
+
+### Documents and forms
+
+- **Staff-only folders for each student** — add named folders to every current and future student profile, such as one for site supervisor correspondence. Folders appear on the student's **Documents** tab for program staff only, and files stay with the student across all terms. Each file can be up to 4 MB. You can't rename or remove a folder after saving, or delete files added to it.
+- **Other versions of the learning contract** — see [Learning Contract variants](#learning-contract-variants).
+
+### Program setup and simulations
+
+- **Links to SimCare's YouTube, Instagram and LinkedIn** — when on, people in your program see small links to SimCare's videos and social pages in the account menu, the **Support** menu, the help for logging hours, and the screen students see while they wait for clearance. When off, those links are hidden, and written guides and support stay where they are. SimCare doesn't post anything or share student information with those sites. On by default.
+
+### Sending a form to new sites
+
+Use **Send a form to new sites** to collect information from a site before you approve it. When a student requests a site that isn't approved yet, they enter the name and email of the person at the site who should fill out the form, and SimCare emails it to that person. The student can't select supervisors in clearance until you approve the site.
+
+To set it up:
+
+1. In the form builder, set who fills out the form to **Multiple people**, choose **External signers only**, and add one external signer. Only forms set up this way appear in the list.
+2. In **Program Settings → Settings**, open **Sites**, click **Edit** next to **Send a form to new sites**, then click **Choose a form**.
+3. Under **Tracks**, check the tracks that use this form. Leave all of them unchecked to use it for every track that doesn't have its own form. Click **Add another form** to use a different form for other tracks.
+4. If one answer means the site is saying no, pick it under **Which answer means the site says no?** A student whose site gives that answer is told the site declined and to choose another one.
+5. Click **Save changes**.
+
+The admins chosen under [Admins who get these emails](/fieldx/notification-settings#notification-recipients) are emailed when a site completes or declines the form. To review the answers, see [Approving new site requests](/fieldx/step-2-managing-established-sites#approving-new-site-requests).
+
+### Approving hours for a supervisor
+
+When a site supervisor can't sign an hours report, someone at your school can approve the hours for them. By default, any program admin can do this. If your program needs specific people to do it, such as a licensed director, name them:
+
+1. In **Program Settings → Settings**, open **Hours and reports** and click **Edit** next to **Who can approve hours for a supervisor**.
+2. Select **Only people I choose**, then search for and choose admins or faculty.
+3. To limit a person to certain tracks, check those tracks under their name. Leave all of them unchecked to include every track.
+4. Click **Save changes**.
+
+<Warning>
+  Your list replaces the default. Admins who aren't on it can no longer approve hours for a supervisor, so choose yourself if you need to.
+</Warning>
+
+Faculty you choose see only the students in their own cohorts. To let them find every student, select **Grant director access** for them on the **Members** tab.
+
+To approve hours for a supervisor:
+
+1. Open the student's hours report. The student must have signed it first.
+2. Click **Approve on their behalf** next to the supervisor, or choose **Approve on behalf** from the supervisor's **...** menu.
+3. Confirm the approval. You can't undo it.
+
+The report shows your name and the time, and a comment is added that the student can see. If the report needs another signature, such as faculty, the hours stay unapproved until that person signs. The supervisor can no longer sign or deny that document. Nobody can approve their own hours.
 
 ### Ask AI for settings
 
-Click the search box on the **Settings** tab and switch from **Search** to **Ask AI** to ask what a setting does, or to request a change in plain language. Ask AI applies its proposed changes to your unsaved settings, so review them and click **Save** to keep them. Settings with custom editors are read only to Ask AI.
+Next to the search box on the **Settings** tab, switch from **Search** to **Ask AI** to ask what a setting does, or to request a change in plain language. Ask AI applies its proposed changes to your unsaved settings, so review them and click **Save changes** to keep them. Ask AI can explain settings with their own editors, but can't change them.
 
 ### Re-clearance requirements
 
-Choose which changes require a student to redo the clearance flow. Existing cleared students are not affected — each toggle only applies to changes made after you enable it. All three are off by default.
+Under **Program Settings → Settings → Completing clearance again**, choose which changes require a student to redo the clearance flow. The level and track settings apply only to moves made after you turn them on. The new-term setting can apply right away: if a term is already running, it counts as the new term. All three are off by default.
 
-- **Placement level changes** — when on, moving a student to a new level (for example Practicum → Internship) re-locks that student until they redo clearance for the new level.
-- **Track changes** — when on, moving a student to a new track type (for example CODAC → Clinical Mental Health) re-locks that student until they redo clearance for the new track. See [Changing a student's track](/fieldx/step-1-adding-managing-faculty-students#changing-a-students-track).
-- **New term starts** — when on, students are automatically prompted to redo clearance at the start of each new term. Students who are already in an active Practicum or Internship placement are **not** blocked — they see a red dot on their **Clearance Tasks** button as a reminder, but can keep logging hours and accessing their placement. Students who are between placements (for example, cleared for a future term but not yet placed) are blocked until they complete the new term's clearance.
+- **Require clearance again after a level change** — when on, moving a student to a new level (for example Practicum → Internship) re-locks that student until they redo clearance for the new level.
+- **Require clearance again after a track change** — when on, moving a student to a new track type (for example CODAC → Clinical Mental Health) re-locks that student until they redo clearance for the new track. See [Changing a student's track](/fieldx/step-1-adding-managing-faculty-students#changing-a-students-track).
+- **Require clearance again in a new term** — when on, students are automatically prompted to redo clearance at the start of each new term. Students who are already in an active Practicum or Internship placement are **not** blocked — they see a red dot on their **Clearance Tasks** button as a reminder, but can keep logging hours and accessing their placement. Students who are between placements (for example, cleared for a future term but not yet placed) are blocked until they complete the new term's clearance. If two terms have the same start and end dates, a student approved for one isn't asked to redo clearance for the other.
 
 Level and track changes always block until re-clearance is complete. Term changes only block students who are not currently in an active placement.
 
@@ -219,16 +315,16 @@ If your program uses Learning Contracts, you can define **named variants** — e
 
 ### Defining variants
 
-From **Program Settings → Settings**, scroll to **Learning Contract Variants** and click **Add variant**. Each variant needs four fields:
+From **Program Settings → Settings → Documents and forms**, click **Edit** next to **Other versions of the learning contract**, then click **Add version**. Each version needs four fields:
 
 | Field | What it is |
 | --- | --- |
-| **Key** | Short identifier used to link a cohort to this variant, e.g. `advanced_msw`. Lowercase, no spaces. |
-| **Label** | Human-readable name shown to admins when picking a variant for a cohort, e.g. `Advanced MSW Practicum Learning Contract`. |
+| **Code** | Short identifier used to link a cohort to this variant, e.g. `advanced_msw`. Lowercase, no spaces. |
+| **Name** | Human-readable name shown to admins when picking a variant for a cohort, e.g. `Advanced MSW Practicum Learning Contract`. |
 | **Draft form** | The form students fill out as the initial draft. Pick from any form owned by a program admin or teacher. |
 | **Final sign-off form** | The form used for the final signature step after the draft is approved. |
 
-Click **Save** at the bottom of the page to persist the list. Every variant needs all four fields filled in before you can save.
+Click **Save changes** to keep the list. Every variant needs all four fields filled in before you can save.
 
 Cohorts you don't explicitly assign a variant to fall back to the **standard Learning Contract** for your program — you don't need to add a variant just to keep existing behavior.
 

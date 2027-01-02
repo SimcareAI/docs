@@ -55,7 +55,7 @@ How it works:
 
 Two guardrails protect against accidental re-enrollment:
 
-- If you previously **removed** a student from your program (via the bulk **Remove** action), they are never re-enrolled by domain match — you must add them back explicitly.
+- If you previously **removed** a student from your program (via the bulk **Remove** action), they are never re-enrolled by domain match — you must add them back explicitly, for example with **Reinstate** under [Removed members](#reinstating-removed-members).
 - If a student is already an active or inactive member of any other program, domain-based enrollment is skipped so they aren't silently moved between programs.
 
 ### Shared domains: the program chooser
@@ -100,7 +100,7 @@ You can select more than one student before choosing **Assign Track** if a whole
 
 ### Re-clearance after a placement change
 
-If your program has **Placement level changes** or **Track changes** enabled under [Customization → Settings → Re-clearance requirements](/fieldx/step-0-2-customization-settings#re-clearance-requirements), reassigning a student to a new level (for example Practicum → Internship) or a new track type (for example CODAC → Clinical Mental Health) automatically re-locks that student's Field Experience until they redo the clearance flow for the new placement.
+If your program has **Require clearance again after a level change** or **Require clearance again after a track change** on under [Customization → Settings → Re-clearance requirements](/fieldx/step-0-2-customization-settings#re-clearance-requirements), reassigning a student to a new level (for example Practicum → Internship) or a new track type (for example CODAC → Clinical Mental Health) automatically re-locks that student's Field Experience until they redo the clearance flow for the new placement.
 
 What happens when it fires:
 
@@ -128,16 +128,26 @@ Student rows provide **View Profile**, **View as Student**, and removal actions.
   <video controls playsInline preload="metadata" className="w-full aspect-video rounded-xl" title="FieldX student profile tutorial" aria-label="FieldX student profile tutorial" poster="/docs/images/video-posters/fieldx-student-profile.jpg" src="/videos/fieldx-student-profile.mp4"></video>
 </Frame>
 
+## Reinstating removed members
+
+Removing a member keeps their history. To see everyone who was removed, select **Removed members** on the **Members** tab.
+
+The list shows each person's name, email and role, plus when they were removed and by whom, newest first. Use **Search by name or email** to find someone.
+
+Select **Reinstate** next to a member to restore their access with the role they had. They leave the removed list and appear back on the roster.
+
 ## Switching a user's role
 
 In the Instructors/Admin sub-tab, use the inline **Role** dropdown to flip a user between Instructor and Admin without removing them.
+
+Only a program admin can make someone an admin, change an admin's role, or remove an admin.
 
 ## Following up with members who never signed in
 
 For members you invited with **Send credentials email to new accounts** on, but who haven't logged in yet, the **Members** table surfaces a quick way to nudge them:
 
 - Open **Program Settings → Members** and click **Filters**. Under **Sign-in status**, choose **Never logged in** to narrow the table to just those accounts.
-- On any row for a student, instructor, or admin who has never signed in, click **Resend Credentials**. SimCare generates a fresh temporary password, invalidates the old one, and emails the member a new welcome message with the updated credentials.
+- On any row for a student, instructor, or admin who has never signed in, click **Resend Credentials**. SimCare generates a fresh temporary password, invalidates the old one, and emails the member a new welcome message with the updated credentials. Instructors can do this for students only. For an instructor or admin, a program admin has to do it.
 
 Use this when a member says they never received the original invite, lost the email, or can't get past the sign-in screen. Because the previous password stops working the moment you resend, only click **Resend Credentials** if you actually want the old one revoked.
 
